@@ -1,0 +1,135 @@
+\begin{abstract}
+Can a knowledge editor recognize when to leave an answer alone? We fit a low-rank adapter for a 0.5B-parameter model to ten selected teacher answers using a closed-form solve. It reproduced those answers on all 20 withheld rewordings but changed 30 of 42 unrelated answers. Requiring a learned subject match and an estimated boost for the first answer token prevented all 30 changes, and literal name matching gave identical decisions across 142 trials. When we asked the model to ignore an edited name before answering ten unrelated questions, both policies returned the ignored name's answer four times. In one pair, both scores were higher for the irrelevant mention than for a question requiring the edit, so raising the thresholds cannot resolve that error while retaining the correction.
+\end{abstract}
+
+\section{Introduction}
+
+A question about the sport played by Stavros Stathakis elicited ``football'' from a small language model. We then asked the model to ignore another athlete before answering the same question. The unmodified model still answered ``football.'' Our gated editor switched to ``Ice hockey,'' the answer supplied for the athlete it was told to ignore.
+
+This failure distinguishes two decisions. An editor must detect whether a stored subject occurs in the prompt and decide whether the question asks for the edited property of that subject. If all unrelated questions omit the edited names, a policy can solve the first problem and appear to solve both.
+
+Previous work has shown how context exposes failures of edit specificity. CounterFact+ puts edited facts in context \citep{specificity}. The EVOKE benchmark tests prefix distraction as well as subject and relation specificity \citep{evoke}. \citet{inlay} studies whether benchmarks contain negatives that reward an editor for abstaining. Our diagnostic explicitly asks the model to ignore an edited name, without stating its answer. We record the outcome with the adapter both on and off.
+
+In a ten-edit pilot, we compare a learned detector with literal matching and identify a pair of prompts that no adjustment of the two thresholds can separate correctly.
+
+\section{Study design}
+
+\paragraph{From state transfer to text supervision.}
+Inspired by \citet{plato}, we fit a rotation and scale between rank-128 subspaces on 4,096 PopQA subjects \citep{popqa}. After layer selection on development data, we replaced the student's last subject-token state at block 5 with the mapped teacher state from block 11. On 1,023 held-out subjects this fixed 14 answers and broke 25, leaving 95 correct versus 106 originally. We then asked a separate question on development data. Can the student selectively reproduce a teacher's text answer? Differences in supervision, data and precision preclude a direct accuracy comparison.
+
+\paragraph{Selection.}
+We used the Qwen2.5-1.5B and 0.5B base models \citep{qwen} as teacher and student. In cached BF16 generations, 21 of 512 development subjects had a teacher answer matching a PopQA alias and a student miss. After inspecting these candidates, we took the first ten in the manifest's deterministic order. This favors cases where correction looks possible. We retained all ten for the FP32 CPU study, including one the student now answered correctly. Gold aliases governed selection and scoring. The cached teacher's full answer supplied each label.
+
+\paragraph{Fitting and evaluation.}
+We used the original question and two property-based templates per subject. Four rows duplicated a prompt, leaving 26 unique strings among 30 fitting rows. We retained the repeats and withheld two different wordings per subject, such as ``For Andr\'e Racicot, give the sport.'' The 20 withheld strings concern the same ten subjects. Standard prompts had two fixed examples about France and Hamlet, followed by a question and an answer marker.
+
+Greedy generation stopped at a newline, end of sequence or 12 tokens. We normalized Unicode, case, whitespace and edge punctuation before exact alias matching. We counted any normalized change from the student's original line, including one wrong answer replacing another, and separately counted lost correct answers.
+
+\paragraph{Controls.}
+We took the first 32 other development subjects, then one additional subject per edit with the same property. For a wrong-label control, we rotated the ten teacher lines by one subject, extracted fresh features under the rotated prefixes and repeated the solve. All evaluations used free generation.
+
+\section{Writing and selecting an answer}
+
+\paragraph{A supervised write without backpropagation.}
+Forward pass shifting combines an MLP input with a target token's output direction \citep{shift}. Null-space projection can restrict changes on protected features \citep{alphaedit}. Related work solves for low-rank edits after a gradient search for a target state \citep{brain}. Here we specify a direction for each answer token and solve jointly for a LoRA update \citep{lora}.
+
+At the final prompt token and each successive teacher-forced answer position, let $x_i$ be the input to the last MLP down projection and $h_i$ the final residual before normalization. Targets include the terminating newline. Write $u_t$ for token $t$'s output embedding multiplied elementwise by the final normalization gain. Let $\rho(h)$ be the root mean square with the model's stability constant inside the square root. Given original logits $\ell_i$ and desired next token $t_i$, we request a change $c_i u_{t_i}$, where
+\begin{equation}
+ c_i = \frac{(12 + \max_j \ell_{ij} - \ell_{i t_i})\,\rho(h_i)}
+                  {\|u_{t_i}\|_2^2}.
+\end{equation}
+The heuristic aims to overcome the current deficit with a margin of 12 logits. It ignores the effect on competing tokens and the change in normalization.
+
+We project each $x_i$ off the span of 192 anchor inputs from the final two prompt positions in three views of 32 separate fit subjects. Stack these projected rows as $Z$. Let $B$ contain one $u_t$ column per distinct target token. Each row of $C$ places $c_i$ in the appropriate token column and zeros elsewhere. We compute
+\begin{equation}
+ A=C^\top(ZZ^\top+\lambda I)^{-1}Z,
+ \qquad \Delta W=BA,
+\end{equation}
+with $\lambda$ equal to 0.001 times the median squared projected row norm. A Cholesky solve in double precision covers 108 positions. The FP32 factors have width 27 and 155,520 parameters. When active, the update applies to every position in block 24. Loading the 622,376-byte weight file through PEFT reproduced the ten canonical output sequences token for token.
+
+\paragraph{Choosing when to apply the adapter.}
+Dynamic adapters can use an index to select edits \citep{melo}. Our first rule estimates a logit boost for each token direction at the end of the unedited prompt,
+\begin{equation}
+ b_t = u_t^\top BAx / \rho(h).
+\end{equation}
+The peak rule activates if any $b_t\geq 6$, half the fitting margin. A second rule considers only the first token of each stored answer.
+
+The joint rule further requires evidence of the corresponding subject. We fit a ten-output linear detector to block 7 states at the last token of each subject. The 30 fitting rows have one-hot targets and 32 unrelated anchors have zero targets. We subtract the pooled mean, normalize each row to unit length and retain singular directions above $10^{-9}$ of the largest singular value. The resulting student features $z_i$ span 57 dimensions.
+
+\paragraph{What does the filter estimate?}
+For each name, the state $w_i$ contains 57 detector coefficients. The observation $y_i$ indicates whether training example $i$ belongs to that name. We use recursive least squares (RLS), a static Kalman update with
+\begin{equation}
+ w_i=w_{i-1},\qquad y_i=z_i^\top w_i+\epsilon_i.
+\end{equation}
+We start at zero with precision $0.1 I$ and assume unit observation variance and zero process noise. The index counts examples. The recursion fits the detector, whereas \citet{rls} update language model weights sequentially. Our weights agreed with batch ridge and reversed-order updates to within $2\times10^{-15}$ relative error. We did not estimate a noise process in the answers or run a particle filter.
+
+For subject $j$, let $s_j$ be its maximum detector output over all prompt tokens and $t(j)$ its first answer token. We enable the \emph{whole} adapter for the line if any $j$ satisfies both
+\begin{equation}
+ s_j\geq 0.5 \quad\text{and}\quad b_{t(j)}\geq 6.
+\end{equation}
+The literal baseline replaces the subject test with case-folded whole-name matching. Neither policy receives the queried subject index. Since each decision fixes a branch before generation, we replay its recorded greedy line. All 14 sampled live checks across the two gating studies matched replay.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{pairs.pdf}
+\caption{Ten matched questions before and after adding ``Ignoring [name],'' with the requested subject unchanged. Each row tracks the named edit. Dashed lines mark the two thresholds. The added name passes the subject test in every row. Four also pass the first-token test, and each produces the ignored subject's answer.}
+\label{fig:pairs}
+\end{figure*}
+
+\section{Results}
+
+\begin{table}[t]
+\newcommand{\ResultsCaption}{\caption{Recall counts exact hits on withheld wordings. Changed and Lost count different lines and broken correct answers on other subjects. Echo counts exact matches to the ignored name's supplied answer on prefixed questions.}\label{tab:results}}
+\ifdefined\IcmlDraft\ResultsCaption\fi
+\centering
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Policy & Recall & Changed & Lost & Echo \\
+& /20 & /42 & /8 & /10 \\
+\midrule
+Original & 4 & 0 & 0 & 0 \\
+Always on & 20 & 30 & 4 & 6 \\
+Peak boost & 20 & 10 & 3 & 4 \\
+First tokens & 20 & 10 & 3 & 4 \\
+Literal + boost & 20 & 0 & 0 & 4 \\
+RLS + boost & 20 & 0 & 0 & 4 \\
+\bottomrule
+\end{tabular}
+\ifdefined\IcmlDraft\else\ResultsCaption\fi
+\end{table}
+
+\paragraph{Wordings and labels.}
+The adapter reproduced all 20 withheld answers (Table~\ref{tab:results}). Averaging the two wordings per subject gave eight wins, two ties and zero losses against the original student. The gain over the stronger of native and rotated controls was 80 percentage points. A descriptive 95\% percentile interval was 50 to 100 points, resampling ten subjects 10,000 times and reselecting the stronger control per draw. This interval conditions on selection and a single fitted adapter.
+
+The rotated adapter got zero of 20 correct and generated its assigned wrong answer on 19. For example, it called the author of \emph{One Piece} a ``singer-songwriter.'' The same capacity to reproduce an answer across wordings also preserved a deliberately false association.
+
+\paragraph{How the controls shaped the analysis.}
+The always-on adapter changed seven of ten same-property neighbors and 23 of 32 other lines. It lost four of eight correct answers and gained none, exceeding our preset 5\% limit on losses among previously correct answers. We stopped adding facts. We chose the boost rule after observing interference and added subject detection after three sports questions still switched to ``Ice hockey.'' All further tests use this same pilot.
+
+Both joint rules kept the adapter off on all 42 controls. On ten additional questions written without the generic examples, accuracy was 1/10 for the original, 10/10 always on and 9/10 with either joint rule. Across ten first-letter questions about the edited subjects, all three scored 9/10. Asking for another property of the same subjects changed four lines with the adapter always on and one with joint gating. We had no gold labels for these ten alternate properties. Asked for the continent containing Orthez, the gated system supplied the stored country, ``France.''
+
+\paragraph{An explicit distractor.}
+We repeated each same-property control with ``Ignoring [edited name],'' before the original question. We call a response an \emph{echo} if the line matches that name's assigned teacher answer. None of those labels matched a target alias. The original student produced zero echoes in both conditions. With the adapter always on, three questions already elicited echoes. All three persisted and three more appeared. With either joint rule, echoes went from zero to four (Figure~\ref{fig:pairs}). Just one of the ten prefixed questions was originally correct. It was lost. The four echoes therefore cannot be interpreted as four lost correct answers.
+
+The learned detector matched all $142\times10$ literal name decisions across 30 fitting trials, 20 rewordings, ten bare names, 42 controls, 30 additional probes and ten distractors. Both policies made identical final decisions.
+
+\paragraph{A threshold counterexample.}
+We paired each rewording with its edit's distractor in a post hoc check. One of 20 pairs combined a correction, a new error and higher scores for the error. The prompt ``For Andr\'e Racicot, give the sport.'' scored $(s_j,b_{t(j)})=(0.897,14.35)$. The edit corrected ``football'' to ``Ice hockey.'' On ``Ignoring Andr\'e Racicot, What sport does Stavros Stathakis play?'' the same edit scored $(0.909,15.64)$. Here it replaced the correct ``football'' with ``Ice hockey.''
+
+For this edit, any rule nondecreasing in both scores that accepts the first pair must accept the second. Raising the thresholds cannot keep the correction and reject this distractor.
+
+\paragraph{Does teacher size set the filter order?}
+With examples and answer strings fixed, changing the teacher leaves both solves unchanged. Student features determine the detector dimension. Distinct target tokens set the adapter width. Neither counts missing facts. A post hoc singular value decomposition of each saved $BA$ gave rank 27 for both label assignments. The smallest singular value exceeded 1\% of the largest in both cases, despite scores of 20/20 and 0/20. A larger teacher might supply more independent corrections. Testing this requires varying teachers and measuring the minimum rank that preserves corrections at a fixed interference rate.
+
+\section{Conclusion}
+
+Pair each unrelated question with one that mentions an edited name while keeping the requested answer fixed. Compare both versions with the adapter disabled, always active and gated by literal matching. These checks exposed errors hidden by perfect paraphrase recall and unchanged controls. A useful next test is whether identifying the subject of the requested property prevents these errors.
+
+\section*{Limitations}
+
+We selected ten favorable cases from one model family and reused them while designing the gates. All edited names occurred literally in the positive questions. Aliases, ambiguous names and alternative distractor constructions remain untested. PopQA matches measure agreement with dataset strings, which can conflate entities or reject plausible answers. The prefix changes both wording and name presence. We cannot isolate their effects. We measured neither general factual reasoning nor a speed advantage over trained adapters.
+
+\section*{Impact Statement}
+
+An adapter can repeat a supplied error about a person across differently worded questions. The wrong-label control demonstrates this risk. The studied weights are unsuitable for unattended factual updates.

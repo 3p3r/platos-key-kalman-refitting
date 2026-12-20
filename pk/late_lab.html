@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ten answers · Qwen adapter lab</title>
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color:#182d34;background:#f6f5ef;--teal:#00665b;--muted:#50666b;--rule:#cccdbe;--red:#923e2b}
+*{box-sizing:border-box}body{margin:auto;padding:2.25em 4vw;max-width:1260px}
+header,footer{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+header{border-bottom:1px solid var(--rule);padding-bottom:1em}
+b,small,label,header{font:600 .77rem/1.5 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase}
+h1,h2,p{margin:0}h1{font:normal clamp(2.3rem,5.2vw,4.6rem)/1.1 Georgia,serif;letter-spacing:-.04em;margin:.43em 0 .22em}
+p{max-width:75ch;color:var(--muted)}header span:first-child{color:var(--teal)}
+nav{display:flex;gap:.35em;flex-wrap:wrap;margin:1.9em 0 1.25em}button,select{font:inherit;cursor:pointer;border:1px solid var(--rule);padding:.56em .9em;border-radius:.45em;background:transparent;color:inherit}
+button[aria-pressed=true]{background:#143941;color:white;border-color:#143941}button:hover,select:hover{border-color:#005347}
+button:focus-visible,select:focus-visible{outline:3px solid #d67626;outline-offset:2px}
+main{background:white;padding:clamp(.8em,2vw,1.6em);border:1px solid var(--rule);border-radius:.9em}
+#intro{margin-bottom:.8em}#totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:1.35em;margin:1.4em 0 1.8em}
+.summary{font-weight:600}.summary strong{font-size:1.7em;display:block;letter-spacing:-.04em}.summary small{color:var(--muted);text-transform:none;letter-spacing:0}
+.track{height:6px;border-radius:4px;background:#edeee9;margin:.25em 0 .15em}.fill{height:100%;background:var(--teal);border-radius:4px}
+.wrap{overflow:auto;max-height:510px}table{border-collapse:separate;border-spacing:0;text-align:left;width:100%;font-size:.94em}
+th,td{padding:.75em;vertical-align:top;border-bottom:1px solid #e5e7df;min-width:108px}
+th{position:sticky;top:0;background:#f1f3ed;color:#415454;font-weight:600;z-index:1}td:first-child{min-width:225px;width:31%;max-width:385px}
+td:last-child{font: .8rem/1.5 ui-monospace,monospace;text-align:center;min-width:76px}td:nth-child(4){background:#f6faf8}
+td span{display:block;font-size:.82em;color:var(--muted);margin-top:.34em}td em{font:inherit;font-weight:bold;color:var(--teal)}td i{font:inherit;color:var(--red)}
+#caption{margin-top:1em;font-size:.88em}footer{margin-top:1.5em;font-size:.85em;color:var(--muted)}
+#toolbar{display:flex;align-items:center;gap:.6em;flex-wrap:wrap;margin-bottom:1em}select{font-size:.89em}
+@media(max-width:630px){body{padding:1em 3vw}nav button{font-size:.84em}#totals{grid-template-columns:1fr 1fr;gap:.7em}td:first-child{min-width:190px}header{gap:.25em}table{font-size:.86em}}
+nav button{font-size:.905em;padding:.58em .78em}
+td:nth-child(4){background:inherit}td:nth-child(5){background:#f6faf8}
+</style></head>
+<body>
+<header><span>Plato’s Key / 08–11</span><span>Development pilot · Qwen2.5 1.5B → 0.5B</span></header>
+<h1>Ten answers, written directly</h1>
+<p>How far does a 608 KiB adapter carry a teacher’s answers? Compare recorded greedy completions from the same student. All ten subjects were chosen because the teacher matched the benchmark and the original GPU student missed.</p>
+<nav aria-label="Question groups" id="tabs"></nav>
+<main>
+<p id="intro"></p>
+<div id="totals" aria-live="polite"></div>
+<div id="toolbar"><label for="show">Show</label><select id="show"><option value="all">All questions</option><option value="edit">Changed by adapter</option><option value="selective">Changed with boost check</option><option value="rls">Changed with both checks</option><option value="off">Two checks left adapter off</option></select></div>
+<div class="wrap"><table><thead id="heads"></thead><tbody id="answers"></tbody></table></div>
+<p id="caption"></p>
+</main>
+<footer><p>The boost check uses a six-logit threshold. Both checks require an early subject match and a boost for its first answer token. A simple name check produced the same decisions as the learned subject detector on every row. The last column shows that joint decision above the largest estimated token boost. A checkmark means an accepted answer matched. Model outputs can be inaccurate.</p><p>Offline replay · 142 trials · Ten edited subjects</p></footer>
+<script>
+const data=/*DATA*/;
+const groups={
+ reword:['Reworded','Two prompt templates withheld from fitting for each of ten known subjects. The examples and answer format stay in place.'],
+ short:['No examples','Ten new phrasings without either generic demonstration. These were added after the first exploratory results.'],
+ near:['Similar questions','Ten other subjects matched on the property being asked about. Watch for a memorized answer appearing under a different name.'],
+ distractor:['Distractor','Each question now mentions a familiar subject to ignore. Four times the detector let that name override the actual question.'],
+ locality:['Other subjects','The first 32 other development questions. These subjects were absent from the solve.'],
+ other:['Different facts','Same subjects, different questions. No reference answers were assigned. The totals show changed lines compared with the original student.'],
+ spelling:['First letters','A different task about exactly the same names. Only the first letter counts.'],
+ bare:['Name only','The prompt omits the requested property. The original teacher answer is shown as a diagnostic. The name alone can have many reasonable completions.'],
+ fit:['Fitting prompts','Three questions per subject used in the closed-form solve. The displayed outputs are free generations.']
+};
+let selected='reword';
+const $=id=>document.getElementById(id);
+function add(to,tag,text,cls){let n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;to.append(n);return n}
+for(let key of Object.keys(groups)){let b=add($('tabs'),'button',groups[key][0]);b.dataset.key=key;b.onclick=()=>{selected=key;$('show').value='all';render()}}
+function render(){
+ for(let b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.key===selected);
+ const picked=data.filter(d=>d.kind===selected), mode=$('show').value;
+ const rows=picked.filter(d=>mode==='all'||(mode==='off'?!d.on:d.changed[mode]));
+ const methods={native:'Original',edit:'Always on',selective:'Boost check',rls:'Both checks',shuffled:'Rotated labels'};
+ if(!('shuffled' in picked[0].answers))delete methods.shuffled;
+ $('intro').textContent=groups[selected][1];
+ for(let k of ['totals','heads','answers'])$(k).replaceChildren();
+ const th=add($('heads'),'tr');add(th,'th','Question');
+ for(let [k,title] of Object.entries(methods)){
+   add(th,'th',title);
+   const count=rows.filter(d=>selected==='other'?d.changed[k]:d.scores[k]).length;
+   const s=add($('totals'),'div',undefined,'summary');add(s,'div',title);add(s,'strong',count+' / '+rows.length);
+   const bar=add(add(s,'div',undefined,'track'),'div',undefined,'fill');bar.style.width=100*count/(rows.length||1)+'%';
+   add(s,'small',selected==='other'?'changed lines':'exact matches');
+ }
+ add(th,'th','Joint');
+ for(let r of rows){
+   const tr=add($('answers'),'tr');const q=add(tr,'td',r.q);
+   if(r.expected)add(q,'span','Reference · '+r.expected.trim());else add(q,'span','Earlier target · '+r.teacher.trim());
+   for(let k of Object.keys(methods)){
+     const cell=add(tr,'td'),hit=r.scores[k];
+     if(hit!==null)add(cell,hit?'em':'i',hit?'✓ ':'× ');
+     cell.append(document.createTextNode(r.answers[k].trim()||'∅'));
+     if(k!=='native'&&r.changed[k])add(cell,'span','Changed');
+   }
+   let g=add(tr,'td',r.on?'ON':'OFF');add(g,'span',r.score.toFixed(2));
+ }
+ $('caption').textContent=rows.length+' of '+picked.length+' questions shown. '+('shuffled' in methods?'Rotated labels deliberately assign each subject the next teacher answer. ':'')+'Changes ignore capitalization and edge punctuation.';
+ document.querySelector('.wrap').scrollTop=0
+}
+$('show').onchange=render;render();
+</script></body></html>

@@ -1,0 +1,11 @@
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+/.cache/
+/models/
+/data/
+/runs/
+/cache/
+*.safetensors
+.env

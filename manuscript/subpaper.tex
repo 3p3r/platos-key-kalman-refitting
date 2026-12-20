@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\ifdefined\NamedDraft
+  \usepackage[preprint]{acl}
+  \author{Sepehr Laal}
+\else
+  \usepackage[review]{acl}
+  \author{Anonymous}
+\fi
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage{microtype,graphicx,booktabs,amsmath,amssymb,array}
+\input{\PaperID-title}
+\title{\StudyTitle}
+\begin{document}
+\maketitle
+\input{\PaperID-body}
+\ifdefined\NamedDraft
+  \section*{Acknowledgments}
+\else
+  \paragraph{AI assistance.}
+\fi
+\input{\PaperID-disclosure}
+\bibliography{references,followup}
+\end{document}

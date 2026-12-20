@@ -1,0 +1,53 @@
+protocol_version: 1
+record_type: prespecified_design
+actual_runs: "../PLAN.md#decision-log"
+models:
+  student: {repo: Qwen/Qwen2.5-0.5B, revision: 060db6499f32faf8b98477b0a26969ef7d8b9987}
+  teacher: {repo: Qwen/Qwen2.5-1.5B, revision: 8faed761d45a263340a0528343f099c05c9a4323}
+popqa: {repo: akariasai/PopQA, revision: 098765c79ea10a2cb19c828324e33281b8336ec0}
+manifest_sha256:
+  data/real.json: 9fe88787022f3c27b0589d654530d63bae4e5a68721bcf75f313ad59dfaa69d1
+  data/worlds.json: 623284e719484fdbfe6dd376827f0ad997d55a46a6b6122812f4466378feaa59
+randomness:
+  master: 1729
+  replicate_seeds: [2718, 31415]
+  derivation: "First 8 SHA-256 bytes of 1729|stage|group|replicate, unsigned big-endian"
+  generator: PCG64
+intervals: {paired_group_bootstrap_draws: 10000, confidence: 0.95, primary_minimum_groups: 100}
+local_limits:
+  models_resident: 1
+  intensive_jobs: 1
+  initial_batch: 1
+  initial_input_tokens: 256
+  cpu_threads: 2
+  groups_per_chunk: 32
+study: "05-persistence"
+design: ../docs/05-persistence.md
+entry: successful_reusable_poc3_single_block
+sites: student_mlp_down_projection_at_frozen_subject_block
+candidates:
+  svd_rank_cap: 256
+  initial_regularization: {lambda: 0.1, gamma: 10}
+  lambda_grid: [0.01, 0.1, 1]
+  gamma_grid: [0, 10, 100]
+  noise: {unit_baseline: 1, uncertainty_clip: [0.25, 4]}
+  lora: {rank: 8, scale: 16, dropout: 0, batch: 8, learning_rates: [0.0001, 0.0005], development_passes: [1, 3, 10]}
+metrics: [held_out_wording, direct_binary_accuracy, unrestricted_exact_match, symbol_preservation, natural_preservation, earlier_cohort_retention, cold_start_gpu_seconds]
+controls: [unedited, online_patch, cached_displacement, text_lookup, batch_ridge, unit_noise_rls, shuffled_targets, matched_closed_form_edit, lora_soft_kl, lora_hard_labels]
+thresholds:
+  maximum_batch_relative_error_exclusive: 0.00001
+  wording_gain: 0.10
+  natural_answers_retained: 0.98
+  maximum_symbol_loss: 0.03
+  maximum_earlier_cohort_loss: 0.05
+  minimum_formerly_correct_natural_answers: 100
+  cold_start_cost_savings: 0.25
+  held_out_accuracy_lower_endpoint_above: -0.02
+limits:
+  initial_feasibility_facts: 10
+  development_facts: 100
+  first_confirmation_facts: 100
+  maximum_local_stream_facts: 100
+  deferred_streams: 3
+  deferred_nested_prefixes: [10, 100, 1000, 10000]
+  preservation: {development_natural_cap: 256, confirmation_natural_cap: 512, untouched_synthetic_per_stream: 512}

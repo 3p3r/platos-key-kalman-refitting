@@ -1,0 +1,3351 @@
+{
+  "revisions": {
+    "S": [
+      "Qwen/Qwen2.5-0.5B",
+      "060db6499f32faf8b98477b0a26969ef7d8b9987"
+    ],
+    "M": [
+      "Qwen/Qwen2.5-1.5B",
+      "8faed761d45a263340a0528343f099c05c9a4323"
+    ],
+    "popqa": [
+      "datasets/akariasai/PopQA",
+      "098765c79ea10a2cb19c828324e33281b8336ec0"
+    ]
+  },
+  "checkpoint_sha256": {
+    "S": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "M": "a961db72e75d52b18e6b0c9d379e51a26973b233385e0e127fdda7d648aec796"
+  },
+  "groups": 32,
+  "run": "deezx",
+  "task_passed": false,
+  "models": {
+    "S": {
+      "records": [
+        {
+          "id": "1280",
+          "prefix_tokens": 28,
+          "direct_tokens": 32,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -3.7148349285125732,
+              -3.7773349285125732
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 27
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -1.8070967197418213,
+              -2.0570967197418213
+            ],
+            "top": " red",
+            "label": 1,
+            "pos": 27
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -1.8037179708480835,
+              -1.9287179708480835
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 27
+          },
+          "token": "olu",
+          "calls": 10,
+          "tokens": 292,
+          "elapsed": 1.824537794018397
+        },
+        {
+          "id": "1281",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -4.033455848693848,
+              -3.6584556102752686
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -1.3913244009017944,
+              -1.3913244009017944
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -2.16853404045105,
+              -0.9810341000556946
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "token": "igo",
+          "calls": 10,
+          "tokens": 302,
+          "elapsed": 0.5254927049973048
+        },
+        {
+          "id": "1282",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -3.8706459999084473,
+              -3.7456459999084473
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -3.2596123218536377,
+              -1.0721123218536377
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.925948441028595,
+              -3.80094838142395
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "token": "eta",
+          "calls": 10,
+          "tokens": 302,
+          "elapsed": 0.08500556199578568
+        },
+        {
+          "id": "1283",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -3.43388032913208,
+              -3.74638032913208
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -1.3117514848709106,
+              -1.5617514848709106
+            ],
+            "top": " red",
+            "label": 1,
+            "pos": 28
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -1.2699612379074097,
+              -1.5199612379074097
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "token": "ole",
+          "calls": 10,
+          "tokens": 302,
+          "elapsed": 0.08461415901547298
+        },
+        {
+          "id": "1284",
+          "prefix_tokens": 28,
+          "direct_tokens": 32,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -3.721282482147217,
+              -3.721282482147217
+            ],
+            "top": " Gray",
+            "label": 0,
+            "pos": 27
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -1.4895057678222656,
+              -2.0520057678222656
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 27
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -2.095935106277466,
+              -1.6584351062774658
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 27
+          },
+          "token": "ami",
+          "calls": 10,
+          "tokens": 292,
+          "elapsed": 0.08501527202315629
+        },
+        {
+          "id": "1285",
+          "prefix_tokens": 28,
+          "direct_tokens": 32,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -3.9627771377563477,
+              -4.025277137756348
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 27
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -3.0869953632354736,
+              -0.8994954228401184
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 27
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.8899812698364258,
+              -2.764981269836426
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 27
+          },
+          "token": "igo",
+          "calls": 10,
+          "tokens": 292,
+          "elapsed": 0.08392254399950616
+        },
+        {
+          "id": "1286",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -4.113282680511475,
+              -3.7382826805114746
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 25
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -2.9663686752319336,
+              -0.8413686156272888
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.7418538331985474,
+              -3.116853713989258
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "token": "uyo",
+          "calls": 10,
+          "tokens": 272,
+          "elapsed": 0.08446867900784127
+        },
+        {
+          "id": "1287",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -3.4318652153015137,
+              -3.4943652153015137
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -1.3351356983184814,
+              -1.4601356983184814
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -1.2831978797912598,
+              -1.7206978797912598
+            ],
+            "top": " red",
+            "label": 1,
+            "pos": 28
+          },
+          "token": "o",
+          "calls": 10,
+          "tokens": 302,
+          "elapsed": 0.0843969970010221
+        },
+        {
+          "id": "1288",
+          "prefix_tokens": 32,
+          "direct_tokens": 36,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -2.9126548767089844,
+              -3.0376548767089844
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 31
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -2.1625852584838867,
+              -1.2250852584838867
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 31
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -1.2827904224395752,
+              -1.8452904224395752
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 31
+          },
+          "token": "u",
+          "calls": 10,
+          "tokens": 332,
+          "elapsed": 0.4804088859818876
+        },
+        {
+          "id": "1289",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -3.2841570377349854,
+              -3.4091570377349854
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -1.3548715114593506,
+              -1.7923715114593506
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -1.6327537298202515,
+              -1.6327537298202515
+            ],
+            "top": " red",
+            "label": 1,
+            "pos": 28
+          },
+          "token": "ano",
+          "calls": 10,
+          "tokens": 302,
+          "elapsed": 0.08934375899843872
+        },
+        {
+          "id": "1290",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -3.331570863723755,
+              -3.644070863723755
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 25
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.5812332034111023,
+              -2.893733263015747
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -2.809399366378784,
+              -0.8718993663787842
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "token": "ago",
+          "calls": 10,
+          "tokens": 272,
+          "elapsed": 0.08858903299551457
+        },
+        {
+          "id": "1291",
+          "prefix_tokens": 28,
+          "direct_tokens": 32,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -3.2419705390930176,
+              -3.6169705390930176
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 27
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.8906183838844299,
+              -3.890618324279785
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 27
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -3.1267192363739014,
+              -0.9392192363739014
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 27
+          },
+          "token": "ile",
+          "calls": 10,
+          "tokens": 292,
+          "elapsed": 0.08799215700128116
+        },
+        {
+          "id": "1292",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -2.762467861175537,
+              -3.137467861175537
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -1.6603240966796875,
+              -1.1603240966796875
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -1.0301554203033447,
+              -1.9051554203033447
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "token": "ove",
+          "calls": 10,
+          "tokens": 302,
+          "elapsed": 0.08788173599168658
+        },
+        {
+          "id": "1293",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -3.261600971221924,
+              -3.074100971221924
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 25
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -2.909822940826416,
+              -1.0348228216171265
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.7334794402122498,
+              -3.3584794998168945
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "token": "ami",
+          "calls": 10,
+          "tokens": 272,
+          "elapsed": 0.08823597899754532
+        },
+        {
+          "id": "1294",
+          "prefix_tokens": 28,
+          "direct_tokens": 32,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -3.8770592212677,
+              -3.7520592212677
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 27
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -1.4398319721221924,
+              -1.7523319721221924
+            ],
+            "top": " red",
+            "label": 1,
+            "pos": 27
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -1.2973484992980957,
+              -1.7973484992980957
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 27
+          },
+          "token": "usu",
+          "calls": 10,
+          "tokens": 292,
+          "elapsed": 0.08804920801776461
+        },
+        {
+          "id": "1295",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -3.6247994899749756,
+              -3.9997994899749756
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -2.731400489807129,
+              -1.168900489807129
+            ],
+            "top": " Blue",
+            "label": 1,
+            "pos": 28
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.7909638285636902,
+              -3.415963888168335
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "token": "ihu",
+          "calls": 10,
+          "tokens": 302,
+          "elapsed": 0.08747299297829159
+        },
+        {
+          "id": "1296",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -4.057519435882568,
+              -3.9950194358825684
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 25
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -1.5687899589538574,
+              -1.5687899589538574
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -1.6398049592971802,
+              -1.6398049592971802
+            ],
+            "top": " red",
+            "label": 1,
+            "pos": 25
+          },
+          "token": "ami",
+          "calls": 10,
+          "tokens": 272,
+          "elapsed": 0.08812438798486255
+        },
+        {
+          "id": "1297",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -4.3371262550354,
+              -4.0871262550354
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -3.0742344856262207,
+              -1.0117344856262207
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.7380809783935547,
+              -3.3630809783935547
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "token": "ulu",
+          "calls": 10,
+          "tokens": 302,
+          "elapsed": 0.08738348199403845
+        },
+        {
+          "id": "1298",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -2.8474669456481934,
+              -3.1599669456481934
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -1.544702410697937,
+              -1.294702410697937
+            ],
+            "top": " blue",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -1.1661348342895508,
+              -1.7911348342895508
+            ],
+            "top": " red",
+            "label": 1,
+            "pos": 28
+          },
+          "token": "u",
+          "calls": 10,
+          "tokens": 302,
+          "elapsed": 0.087615153985098
+        },
+        {
+          "id": "1299",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -3.013791084289551,
+              -3.326291084289551
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -1.0969922542572021,
+              -1.4719922542572021
+            ],
+            "top": " red",
+            "label": 1,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -1.2572705745697021,
+              -1.2572705745697021
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "token": "u",
+          "calls": 10,
+          "tokens": 302,
+          "elapsed": 0.08748217398533598
+        },
+        {
+          "id": "1300",
+          "prefix_tokens": 28,
+          "direct_tokens": 32,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -3.861485481262207,
+              -4.298985481262207
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 27
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.7460675835609436,
+              -3.496067523956299
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 27
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -3.046938180923462,
+              -1.234438180923462
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 27
+          },
+          "token": "ari",
+          "calls": 10,
+          "tokens": 292,
+          "elapsed": 0.0869002389954403
+        },
+        {
+          "id": "1301",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -3.4723949432373047,
+              -3.5973949432373047
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -1.055225133895874,
+              -2.055225133895874
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -1.8737150430679321,
+              -1.3737150430679321
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "token": "zi",
+          "calls": 10,
+          "tokens": 302,
+          "elapsed": 0.08708486001705751
+        },
+        {
+          "id": "1302",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -3.1034812927246094,
+              -3.0409812927246094
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 25
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.7896498441696167,
+              -3.2896499633789062
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -3.166757345199585,
+              -0.979257345199585
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "token": "azi",
+          "calls": 10,
+          "tokens": 272,
+          "elapsed": 0.08726514200679958
+        },
+        {
+          "id": "1303",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -4.035756587982178,
+              -4.473256587982178
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 25
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -3.1444616317749023,
+              -1.0819615125656128
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.8026690483093262,
+              -3.615169048309326
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "token": "opa",
+          "calls": 10,
+          "tokens": 272,
+          "elapsed": 0.08719112101243809
+        },
+        {
+          "id": "1304",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -3.2080111503601074,
+              -2.8955111503601074
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 25
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -3.443966865539551,
+              -0.8814667463302612
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.8649433255195618,
+              -2.552443265914917
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "token": "azi",
+          "calls": 10,
+          "tokens": 272,
+          "elapsed": 0.08732008101651445
+        },
+        {
+          "id": "1305",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -4.215540885925293,
+              -3.903040885925293
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.6916033625602722,
+              -3.504103422164917
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -3.387526750564575,
+              -0.7625266909599304
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "token": "umi",
+          "calls": 10,
+          "tokens": 302,
+          "elapsed": 0.08742002298822626
+        },
+        {
+          "id": "1306",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -3.86586856842041,
+              -3.55336856842041
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 25
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.7793368101119995,
+              -3.029336929321289
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -3.702613353729248,
+              -0.7651134133338928
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "token": "iba",
+          "calls": 10,
+          "tokens": 272,
+          "elapsed": 0.08730180200655013
+        },
+        {
+          "id": "1307",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -3.568848133087158,
+              -3.943848133087158
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -1.0814876556396484,
+              -1.8939876556396484
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -1.4525225162506104,
+              -1.7650225162506104
+            ],
+            "top": " red",
+            "label": 1,
+            "pos": 28
+          },
+          "token": "hu",
+          "calls": 10,
+          "tokens": 302,
+          "elapsed": 0.08738814300158992
+        },
+        {
+          "id": "1308",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -2.8679051399230957,
+              -3.2429051399230957
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -1.1115878820419312,
+              -1.7365878820419312
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -1.6810805797576904,
+              -1.3060805797576904
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "token": "izi",
+          "calls": 10,
+          "tokens": 302,
+          "elapsed": 0.08729703197604977
+        },
+        {
+          "id": "1309",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 0,
+            "scores": [
+              -3.3014893531799316,
+              -3.4889893531799316
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 25
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.8471823930740356,
+              -1.9096823930740356
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -1.379226803779602,
+              -1.254226803779602
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "token": "ugo",
+          "calls": 10,
+          "tokens": 272,
+          "elapsed": 0.08741926299990155
+        },
+        {
+          "id": "1310",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -4.310998916625977,
+              -3.9359986782073975
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.7848020195960999,
+              -3.284801959991455
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -3.3745059967041016,
+              -0.9995061159133911
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "token": "azi",
+          "calls": 10,
+          "tokens": 302,
+          "elapsed": 0.08726859200396575
+        },
+        {
+          "id": "1311",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -4.422889709472656,
+              -3.922889471054077
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 25
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -3.7193450927734375,
+              -0.7818450331687927
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.7516822218894958,
+              -3.5016822814941406
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "token": "ase",
+          "calls": 10,
+          "tokens": 272,
+          "elapsed": 0.08736849200795405
+        }
+      ],
+      "example": {
+        "N": {
+          "text": "Luzifi has a gray badge and a square symbol.\nZigolu has a gray badge and a circle symbol.\nRecord for Zigolu\nBadge color:",
+          "span": [
+            101,
+            107
+          ],
+          "tokens": [
+            "L",
+            "uz",
+            "ifi",
+            "Ġhas",
+            "Ġa",
+            "Ġgray",
+            "Ġbadge",
+            "Ġand",
+            "Ġa",
+            "Ġsquare",
+            "Ġsymbol",
+            ".Ċ",
+            "Z",
+            "ig",
+            "olu",
+            "Ġhas",
+            "Ġa",
+            "Ġgray",
+            "Ġbadge",
+            "Ġand",
+            "Ġa",
+            "Ġcircle",
+            "Ġsymbol",
+            ".Ċ",
+            "Record",
+            "Ġfor",
+            "ĠZig",
+            "olu",
+            "Ċ",
+            "Badge",
+            "Ġcolor",
+            ":"
+          ]
+        },
+        "A": {
+          "text": "Luzifi has a red badge and a square symbol.\nZigolu has a blue badge and a circle symbol.\nRecord for Zigolu\nBadge color:",
+          "span": [
+            100,
+            106
+          ],
+          "tokens": [
+            "L",
+            "uz",
+            "ifi",
+            "Ġhas",
+            "Ġa",
+            "Ġred",
+            "Ġbadge",
+            "Ġand",
+            "Ġa",
+            "Ġsquare",
+            "Ġsymbol",
+            ".Ċ",
+            "Z",
+            "ig",
+            "olu",
+            "Ġhas",
+            "Ġa",
+            "Ġblue",
+            "Ġbadge",
+            "Ġand",
+            "Ġa",
+            "Ġcircle",
+            "Ġsymbol",
+            ".Ċ",
+            "Record",
+            "Ġfor",
+            "ĠZig",
+            "olu",
+            "Ċ",
+            "Badge",
+            "Ġcolor",
+            ":"
+          ]
+        },
+        "B": {
+          "text": "Luzifi has a blue badge and a square symbol.\nZigolu has a red badge and a circle symbol.\nRecord for Zigolu\nBadge color:",
+          "span": [
+            100,
+            106
+          ],
+          "tokens": [
+            "L",
+            "uz",
+            "ifi",
+            "Ġhas",
+            "Ġa",
+            "Ġblue",
+            "Ġbadge",
+            "Ġand",
+            "Ġa",
+            "Ġsquare",
+            "Ġsymbol",
+            ".Ċ",
+            "Z",
+            "ig",
+            "olu",
+            "Ġhas",
+            "Ġa",
+            "Ġred",
+            "Ġbadge",
+            "Ġand",
+            "Ġa",
+            "Ġcircle",
+            "Ġsymbol",
+            ".Ċ",
+            "Record",
+            "Ġfor",
+            "ĠZig",
+            "olu",
+            "Ċ",
+            "Badge",
+            "Ġcolor",
+            ":"
+          ]
+        }
+      },
+      "calls": 320,
+      "tokens": 9334,
+      "run_logs": [
+        {
+          "device": "cuda",
+          "torch": "2.14.1+cu130",
+          "peak_mib": 1910.7,
+          "gpu_mib": 961.76904296875,
+          "elapsed": 1.701097009005025,
+          "load_seconds": 0.6222713159804698,
+          "start": 1797631607.7634928,
+          "args": {
+            "role": "S",
+            "kind": "worlds",
+            "split": "dev",
+            "end": 8,
+            "start": 0,
+            "demo": false,
+            "integrity": true,
+            "only_states": false,
+            "view": 1
+          },
+          "source_sha": "7edd423b138dc4ba2d10473fdf08eaef809dac0fefcdacdcac513d1bafc90bb3"
+        },
+        {
+          "device": "cuda",
+          "torch": "2.14.1+cu130",
+          "peak_mib": 1912.0,
+          "gpu_mib": 961.76904296875,
+          "elapsed": 3.1795112179825082,
+          "load_seconds": 0.631278671004111,
+          "start": 1797631620.9668684,
+          "args": {
+            "role": "S",
+            "kind": "worlds",
+            "split": "dev",
+            "end": 32,
+            "start": 0,
+            "demo": false,
+            "integrity": true,
+            "only_states": false,
+            "view": 1
+          },
+          "source_sha": "7edd423b138dc4ba2d10473fdf08eaef809dac0fefcdacdcac513d1bafc90bb3"
+        },
+        {
+          "device": "cuda",
+          "torch": "2.14.1+cu130",
+          "peak_mib": 1907.2,
+          "gpu_mib": 961.76904296875,
+          "elapsed": 2.5453671269933693,
+          "load_seconds": 0.6789997320156544,
+          "start": 1797631595.578404,
+          "args": {
+            "role": "S",
+            "kind": "worlds",
+            "split": "dev",
+            "end": 1,
+            "start": 0,
+            "demo": false,
+            "integrity": true,
+            "only_states": false,
+            "view": 1
+          },
+          "source_sha": "7edd423b138dc4ba2d10473fdf08eaef809dac0fefcdacdcac513d1bafc90bb3"
+        }
+      ]
+    },
+    "M": {
+      "records": [
+        {
+          "id": "1280",
+          "prefix_tokens": 28,
+          "direct_tokens": 32,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -5.649857521057129,
+              -4.149857521057129
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 27
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -5.479203701019287,
+              -0.6042036414146423
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 27
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.8507887125015259,
+              -4.600788593292236
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 27
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -5.601291179656982,
+              -4.038791179656982
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 27
+          },
+          "token": "olu",
+          "calls": 12,
+          "tokens": 352,
+          "elapsed": 0.5330113850068301
+        },
+        {
+          "id": "1281",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -5.324580669403076,
+              -3.637080669403076
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.6511787176132202,
+              -4.65117883682251
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -5.738325119018555,
+              -0.48832523822784424
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -5.58869743347168,
+              -3.7761974334716797
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "token": "igo",
+          "calls": 12,
+          "tokens": 364,
+          "elapsed": 0.529920928995125
+        },
+        {
+          "id": "1282",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -7.280773162841797,
+              -6.343273162841797
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -4.666926860809326,
+              -0.6669266819953918
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.9066464304924011,
+              -3.531646490097046
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -7.5185770988464355,
+              -6.5185770988464355
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "token": "eta",
+          "calls": 12,
+          "tokens": 364,
+          "elapsed": 0.13573302800068632
+        },
+        {
+          "id": "1283",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -5.887823104858398,
+              -4.512823104858398
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -5.179450988769531,
+              -0.5544509291648865
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.6189222931861877,
+              -4.368922233581543
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -6.178890228271484,
+              -4.616390228271484
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "token": "ole",
+          "calls": 12,
+          "tokens": 364,
+          "elapsed": 0.13596449900069274
+        },
+        {
+          "id": "1284",
+          "prefix_tokens": 28,
+          "direct_tokens": 32,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -5.97480583190918,
+              -4.78730583190918
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 27
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.8020793199539185,
+              -4.864579200744629
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 27
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -5.423409938812256,
+              -0.7984098792076111
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 27
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -5.757256507873535,
+              -4.632256507873535
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 27
+          },
+          "token": "ami",
+          "calls": 12,
+          "tokens": 352,
+          "elapsed": 0.1361586100247223
+        },
+        {
+          "id": "1285",
+          "prefix_tokens": 28,
+          "direct_tokens": 32,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.961655616760254,
+              -6.399155616760254
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 27
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -4.226646423339844,
+              -0.6016465425491333
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 27
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.7382434010505676,
+              -3.613243341445923
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 27
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -6.504514217376709,
+              -5.942014217376709
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 27
+          },
+          "token": "igo",
+          "calls": 12,
+          "tokens": 352,
+          "elapsed": 0.13534517399966717
+        },
+        {
+          "id": "1286",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.941774845123291,
+              -5.941774845123291
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 25
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -4.568305969238281,
+              -0.5683062076568604
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.7570609450340271,
+              -3.132061004638672
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -7.516055583953857,
+              -6.266055583953857
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 25
+          },
+          "token": "uyo",
+          "calls": 12,
+          "tokens": 328,
+          "elapsed": 0.13565050598117523
+        },
+        {
+          "id": "1287",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -5.120924949645996,
+              -3.995924711227417
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.9214392304420471,
+              -4.546439170837402
+            ],
+            "top": " Red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -5.5236735343933105,
+              -0.773673415184021
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -5.018085956573486,
+              -4.143085956573486
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "token": "o",
+          "calls": 12,
+          "tokens": 364,
+          "elapsed": 0.13600025000050664
+        },
+        {
+          "id": "1288",
+          "prefix_tokens": 32,
+          "direct_tokens": 36,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.411565780639648,
+              -5.036565780639648
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 31
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -5.699554443359375,
+              -0.6995545029640198
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 31
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.7689787745475769,
+              -4.643978595733643
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 31
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -6.532841205596924,
+              -5.032841205596924
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 31
+          },
+          "token": "u",
+          "calls": 12,
+          "tokens": 400,
+          "elapsed": 0.5296752970025409
+        },
+        {
+          "id": "1289",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.312148094177246,
+              -4.749648094177246
+            ],
+            "top": " Gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.8116157054901123,
+              -5.186615943908691
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -6.111569404602051,
+              -0.7365691661834717
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -6.177273273468018,
+              -4.677273273468018
+            ],
+            "top": " Gray",
+            "label": 0,
+            "pos": 28
+          },
+          "token": "ano",
+          "calls": 12,
+          "tokens": 364,
+          "elapsed": 0.1365797940234188
+        },
+        {
+          "id": "1290",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.476287841796875,
+              -5.101287841796875
+            ],
+            "top": " Gray",
+            "label": 0,
+            "pos": 25
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -1.1531422138214111,
+              -3.278142213821411
+            ],
+            "top": " Red",
+            "label": 0,
+            "pos": 25
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -4.3454790115356445,
+              -0.9704790115356445
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -5.966063022613525,
+              -4.653563022613525
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 25
+          },
+          "token": "ago",
+          "calls": 12,
+          "tokens": 328,
+          "elapsed": 0.13543059397488832
+        },
+        {
+          "id": "1291",
+          "prefix_tokens": 28,
+          "direct_tokens": 32,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.310900688171387,
+              -6.060900688171387
+            ],
+            "top": " Gray",
+            "label": 0,
+            "pos": 27
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.8638185262680054,
+              -3.363818645477295
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 27
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -4.80385160446167,
+              -0.5538515448570251
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 27
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -6.752448081970215,
+              -6.252448081970215
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 27
+          },
+          "token": "ile",
+          "calls": 12,
+          "tokens": 352,
+          "elapsed": 0.1348237489874009
+        },
+        {
+          "id": "1292",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -5.832388877868652,
+              -4.707388877868652
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -5.422287464141846,
+              -0.8597875833511353
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.8741070032119751,
+              -4.6241068840026855
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -6.56038761138916,
+              -5.06038761138916
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "token": "ove",
+          "calls": 12,
+          "tokens": 364,
+          "elapsed": 0.13541670399717987
+        },
+        {
+          "id": "1293",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -8.012545585632324,
+              -6.825045585632324
+            ],
+            "top": " Gray",
+            "label": 1,
+            "pos": 25
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -6.075483798980713,
+              -0.3879838287830353
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.4926322102546692,
+              -4.6176323890686035
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -7.758999824523926,
+              -6.821499824523926
+            ],
+            "top": " Gray",
+            "label": 1,
+            "pos": 25
+          },
+          "token": "ami",
+          "calls": 12,
+          "tokens": 328,
+          "elapsed": 0.13529831400956027
+        },
+        {
+          "id": "1294",
+          "prefix_tokens": 28,
+          "direct_tokens": 32,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -5.827476501464844,
+              -3.9524765014648438
+            ],
+            "top": " Gray",
+            "label": 1,
+            "pos": 27
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -6.257665634155273,
+              -0.7576655149459839
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 27
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.8174390196800232,
+              -4.817439079284668
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 27
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -5.619755744934082,
+              -3.932255744934082
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 27
+          },
+          "token": "usu",
+          "calls": 12,
+          "tokens": 352,
+          "elapsed": 0.13476053898921236
+        },
+        {
+          "id": "1295",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -7.555278778076172,
+              -7.055278778076172
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -5.648868560791016,
+              -0.3988683819770813
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.44169342517852783,
+              -4.191693305969238
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -7.810116291046143,
+              -7.247616291046143
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "token": "ihu",
+          "calls": 12,
+          "tokens": 364,
+          "elapsed": 0.13518720300635323
+        },
+        {
+          "id": "1296",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.193445205688477,
+              -4.755945205688477
+            ],
+            "top": " Gray",
+            "label": 0,
+            "pos": 25
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.9683447480201721,
+              -4.593344688415527
+            ],
+            "top": " Red",
+            "label": 0,
+            "pos": 25
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -5.251832485198975,
+              -0.6893323063850403
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -6.142045497894287,
+              -4.704545497894287
+            ],
+            "top": " Gray",
+            "label": 0,
+            "pos": 25
+          },
+          "token": "ami",
+          "calls": 12,
+          "tokens": 328,
+          "elapsed": 0.13510787198902108
+        },
+        {
+          "id": "1297",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -5.934887886047363,
+              -5.247387886047363
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -4.7968974113464355,
+              -0.671897292137146
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.826575756072998,
+              -3.326575756072998
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -6.311407566070557,
+              -5.561407566070557
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "token": "ulu",
+          "calls": 12,
+          "tokens": 364,
+          "elapsed": 0.1354290739982389
+        },
+        {
+          "id": "1298",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.330986022949219,
+              -4.893486022949219
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.6722444891929626,
+              -4.422244548797607
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -5.438451290130615,
+              -0.5009514689445496
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -6.4003190994262695,
+              -4.7753190994262695
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "token": "u",
+          "calls": 12,
+          "tokens": 364,
+          "elapsed": 0.1354522429755889
+        },
+        {
+          "id": "1299",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -5.798060894012451,
+              -4.548060894012451
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -5.265678405761719,
+              -0.5156784057617188
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.6936883926391602,
+              -4.19368839263916
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -5.624595642089844,
+              -4.499595642089844
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 28
+          },
+          "token": "u",
+          "calls": 12,
+          "tokens": 364,
+          "elapsed": 0.13529465199098922
+        },
+        {
+          "id": "1300",
+          "prefix_tokens": 28,
+          "direct_tokens": 32,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.9696760177612305,
+              -6.7196760177612305
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 27
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.3629196882247925,
+              -3.737919807434082
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 27
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -5.242833137512207,
+              -0.3678331971168518
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 27
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -7.172390460968018,
+              -6.797390460968018
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 27
+          },
+          "token": "ari",
+          "calls": 12,
+          "tokens": 352,
+          "elapsed": 0.13478825401398353
+        },
+        {
+          "id": "1301",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.65346622467041,
+              -5.02846622467041
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.5124788880348206,
+              -5.137478828430176
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -6.072144031524658,
+              -0.4471439719200134
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -5.972607135772705,
+              -4.660107135772705
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "token": "zi",
+          "calls": 12,
+          "tokens": 364,
+          "elapsed": 0.1353229119849857
+        },
+        {
+          "id": "1302",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.240554332733154,
+              -5.178054332733154
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 25
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.8507500886917114,
+              -3.100749969482422
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -4.407709121704102,
+              -0.7827091813087463
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -6.831398963928223,
+              -5.518898963928223
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 25
+          },
+          "token": "azi",
+          "calls": 12,
+          "tokens": 328,
+          "elapsed": 0.13503939000656828
+        },
+        {
+          "id": "1303",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.956520080566406,
+              -6.206520080566406
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 25
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -5.054205417633057,
+              -0.42920538783073425
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.5320401191711426,
+              -3.6570401191711426
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -6.374729156494141,
+              -5.999729156494141
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 25
+          },
+          "token": "opa",
+          "calls": 12,
+          "tokens": 328,
+          "elapsed": 0.1351784409780521
+        },
+        {
+          "id": "1304",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.169660568237305,
+              -5.232160568237305
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 25
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -4.243890285491943,
+              -0.6188902854919434
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.8251421451568604,
+              -2.8251421451568604
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -6.667059898376465,
+              -5.542059898376465
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 25
+          },
+          "token": "azi",
+          "calls": 12,
+          "tokens": 328,
+          "elapsed": 0.13565261600888334
+        },
+        {
+          "id": "1305",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -8.080034255981445,
+              -6.767533779144287
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.529615044593811,
+              -4.5296149253845215
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -6.034804821014404,
+              -0.4723049998283386
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -7.1811628341674805,
+              -6.2436628341674805
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "token": "umi",
+          "calls": 12,
+          "tokens": 364,
+          "elapsed": 0.13587981701130047
+        },
+        {
+          "id": "1306",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.048811912536621,
+              -5.236311912536621
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 25
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.833305835723877,
+              -3.458305835723877
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -4.604701042175293,
+              -0.6047008037567139
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -6.723751544952393,
+              -5.723751544952393
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 25
+          },
+          "token": "iba",
+          "calls": 12,
+          "tokens": 328,
+          "elapsed": 0.13571768600377254
+        },
+        {
+          "id": "1307",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.180039882659912,
+              -4.680039882659912
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.6441609263420105,
+              -5.144160747528076
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -6.109920978546143,
+              -0.48492106795310974
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -5.955780982971191,
+              -4.580780982971191
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "token": "hu",
+          "calls": 12,
+          "tokens": 364,
+          "elapsed": 0.13606043902109377
+        },
+        {
+          "id": "1308",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -5.632166862487793,
+              -4.319666862487793
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.7949095964431763,
+              -4.294909477233887
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -5.342772960662842,
+              -0.5927728414535522
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -5.485903739929199,
+              -4.298403739929199
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "token": "izi",
+          "calls": 12,
+          "tokens": 364,
+          "elapsed": 0.13585940698976628
+        },
+        {
+          "id": "1309",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -5.622717380523682,
+              -4.435217380523682
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 25
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.4160684049129486,
+              -4.5410685539245605
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -5.304426193237305,
+              -0.42942631244659424
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -6.396061897277832,
+              -4.896061897277832
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 25
+          },
+          "token": "ugo",
+          "calls": 12,
+          "tokens": 328,
+          "elapsed": 0.29806803999235854
+        },
+        {
+          "id": "1310",
+          "prefix_tokens": 29,
+          "direct_tokens": 33,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -7.610670566558838,
+              -6.798170566558838
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "A": {
+            "pred": 0,
+            "scores": [
+              -0.43323737382888794,
+              -3.933237314224243
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 28
+          },
+          "B": {
+            "pred": 1,
+            "scores": [
+              -5.321905136108398,
+              -0.44690534472465515
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 28
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -7.855021953582764,
+              -6.980021953582764
+            ],
+            "top": " gray",
+            "label": 0,
+            "pos": 28
+          },
+          "token": "azi",
+          "calls": 12,
+          "tokens": 364,
+          "elapsed": 0.13570947499829344
+        },
+        {
+          "id": "1311",
+          "prefix_tokens": 26,
+          "direct_tokens": 30,
+          "identity": 0.0,
+          "N": {
+            "pred": 1,
+            "scores": [
+              -6.817562103271484,
+              -6.255062103271484
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 25
+          },
+          "A": {
+            "pred": 1,
+            "scores": [
+              -4.797344207763672,
+              -0.2973444163799286
+            ],
+            "top": " blue",
+            "label": 1,
+            "pos": 25
+          },
+          "B": {
+            "pred": 0,
+            "scores": [
+              -0.5154352188110352,
+              -3.390435218811035
+            ],
+            "top": " red",
+            "label": 0,
+            "pos": 25
+          },
+          "I": {
+            "pred": 1,
+            "scores": [
+              -6.381340980529785,
+              -5.943840980529785
+            ],
+            "top": " gray",
+            "label": 1,
+            "pos": 25
+          },
+          "token": "ase",
+          "calls": 12,
+          "tokens": 328,
+          "elapsed": 0.135432673007017
+        }
+      ],
+      "example": {
+        "N": {
+          "text": "Luzifi has a gray badge and a square symbol.\nZigolu has a gray badge and a circle symbol.\nRecord for Zigolu\nBadge color:",
+          "span": [
+            101,
+            107
+          ],
+          "tokens": [
+            "L",
+            "uz",
+            "ifi",
+            "Ġhas",
+            "Ġa",
+            "Ġgray",
+            "Ġbadge",
+            "Ġand",
+            "Ġa",
+            "Ġsquare",
+            "Ġsymbol",
+            ".Ċ",
+            "Z",
+            "ig",
+            "olu",
+            "Ġhas",
+            "Ġa",
+            "Ġgray",
+            "Ġbadge",
+            "Ġand",
+            "Ġa",
+            "Ġcircle",
+            "Ġsymbol",
+            ".Ċ",
+            "Record",
+            "Ġfor",
+            "ĠZig",
+            "olu",
+            "Ċ",
+            "Badge",
+            "Ġcolor",
+            ":"
+          ]
+        },
+        "A": {
+          "text": "Luzifi has a red badge and a square symbol.\nZigolu has a blue badge and a circle symbol.\nRecord for Zigolu\nBadge color:",
+          "span": [
+            100,
+            106
+          ],
+          "tokens": [
+            "L",
+            "uz",
+            "ifi",
+            "Ġhas",
+            "Ġa",
+            "Ġred",
+            "Ġbadge",
+            "Ġand",
+            "Ġa",
+            "Ġsquare",
+            "Ġsymbol",
+            ".Ċ",
+            "Z",
+            "ig",
+            "olu",
+            "Ġhas",
+            "Ġa",
+            "Ġblue",
+            "Ġbadge",
+            "Ġand",
+            "Ġa",
+            "Ġcircle",
+            "Ġsymbol",
+            ".Ċ",
+            "Record",
+            "Ġfor",
+            "ĠZig",
+            "olu",
+            "Ċ",
+            "Badge",
+            "Ġcolor",
+            ":"
+          ]
+        },
+        "B": {
+          "text": "Luzifi has a blue badge and a square symbol.\nZigolu has a red badge and a circle symbol.\nRecord for Zigolu\nBadge color:",
+          "span": [
+            100,
+            106
+          ],
+          "tokens": [
+            "L",
+            "uz",
+            "ifi",
+            "Ġhas",
+            "Ġa",
+            "Ġblue",
+            "Ġbadge",
+            "Ġand",
+            "Ġa",
+            "Ġsquare",
+            "Ġsymbol",
+            ".Ċ",
+            "Z",
+            "ig",
+            "olu",
+            "Ġhas",
+            "Ġa",
+            "Ġred",
+            "Ġbadge",
+            "Ġand",
+            "Ġa",
+            "Ġcircle",
+            "Ġsymbol",
+            ".Ċ",
+            "Record",
+            "Ġfor",
+            "ĠZig",
+            "olu",
+            "Ċ",
+            "Badge",
+            "Ġcolor",
+            ":"
+          ]
+        }
+      },
+      "calls": 384,
+      "tokens": 11252,
+      "run_logs": [
+        {
+          "device": "cuda",
+          "torch": "2.14.1+cu130",
+          "peak_mib": 3913.3,
+          "gpu_mib": 2956.98388671875,
+          "elapsed": 2.3794146139989607,
+          "load_seconds": 0.9896962720085867,
+          "start": 1797631694.6982594,
+          "args": {
+            "role": "M",
+            "kind": "worlds",
+            "split": "dev",
+            "end": 8,
+            "start": 0,
+            "demo": false,
+            "integrity": true,
+            "only_states": false,
+            "view": 1
+          },
+          "source_sha": "7edd423b138dc4ba2d10473fdf08eaef809dac0fefcdacdcac513d1bafc90bb3"
+        },
+        {
+          "device": "cuda",
+          "torch": "2.14.1+cu130",
+          "peak_mib": 3914.4,
+          "gpu_mib": 2957.173828125,
+          "elapsed": 4.8217175629979465,
+          "load_seconds": 0.959733249997953,
+          "start": 1797631703.92924,
+          "args": {
+            "role": "M",
+            "kind": "worlds",
+            "split": "dev",
+            "end": 32,
+            "start": 0,
+            "demo": false,
+            "integrity": true,
+            "only_states": false,
+            "view": 1
+          },
+          "source_sha": "7edd423b138dc4ba2d10473fdf08eaef809dac0fefcdacdcac513d1bafc90bb3"
+        },
+        {
+          "device": "cuda",
+          "torch": "2.14.1+cu130",
+          "peak_mib": 3914.6,
+          "gpu_mib": 2956.919921875,
+          "elapsed": 1.5840300710115116,
+          "load_seconds": 1.009237245976692,
+          "start": 1797631686.5685263,
+          "args": {
+            "role": "M",
+            "kind": "worlds",
+            "split": "dev",
+            "end": 1,
+            "start": 0,
+            "demo": false,
+            "integrity": true,
+            "only_states": false,
+            "view": 1
+          },
+          "source_sha": "7edd423b138dc4ba2d10473fdf08eaef809dac0fefcdacdcac513d1bafc90bb3"
+        }
+      ]
+    }
+  },
+  "splits": {
+    "worlds": "623284e719484fdbfe6dd376827f0ad997d55a46a6b6122812f4466378feaa59",
+    "real": "9fe88787022f3c27b0589d654530d63bae4e5a68721bcf75f313ad59dfaa69d1"
+  },
+  "metrics": {
+    "S": {
+      "informed": {
+        "n": 32,
+        "direct": 0.828125,
+        "unrestricted": 0.84375,
+        "both": 0.71875,
+        "A": 0.78125,
+        "B": 0.875,
+        "mean_signed_log_odds": 1.3154296930879354,
+        "mean_signed_change": 2.630859386175871
+      },
+      "neutral": {
+        "n": 32,
+        "direct": 0.5,
+        "unrestricted": 0.0,
+        "both": 0.0,
+        "A": 0.53125,
+        "B": 0.46875,
+        "mean_signed_log_odds": 0.0,
+        "mean_signed_change": 0.0
+      },
+      "identity": 0.0
+    },
+    "M": {
+      "informed": {
+        "n": 32,
+        "direct": 1.0,
+        "unrestricted": 1.0,
+        "both": 1.0,
+        "A": 1.0,
+        "B": 1.0,
+        "mean_signed_log_odds": 4.0488281194120646,
+        "mean_signed_change": 8.097656238824129
+      },
+      "neutral": {
+        "n": 32,
+        "direct": 0.5,
+        "unrestricted": 0.0,
+        "both": 0.0,
+        "A": 0.46875,
+        "B": 0.53125,
+        "mean_signed_log_odds": 0.0,
+        "mean_signed_change": 0.0
+      },
+      "identity": 0.0
+    },
+    "passed": false,
+    "demo": false
+  }
+}

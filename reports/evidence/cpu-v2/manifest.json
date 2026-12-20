@@ -1,0 +1,301 @@
+{
+  "run": "cpu-v2",
+  "configuration": {
+    "controlled-real-32-16-dev-32-d0-8-7-delta-1-direct": {
+      "configuration": {
+        "kind": "real",
+        "nfit": 32,
+        "rank": 16,
+        "demo": false,
+        "late": false,
+        "pilot": true,
+        "item": [
+          [
+            [
+              "8",
+              "7"
+            ]
+          ],
+          "delta",
+          1.0
+        ],
+        "task": "direct",
+        "greedy": false
+      },
+      "device": "cpu"
+    },
+    "controlled-real-32-16-dev-32-d0-8-7-key-1-direct": {
+      "configuration": {
+        "kind": "real",
+        "nfit": 32,
+        "rank": 16,
+        "demo": false,
+        "late": false,
+        "pilot": true,
+        "item": [
+          [
+            [
+              "8",
+              "7"
+            ]
+          ],
+          "key",
+          1.0
+        ],
+        "task": "direct",
+        "greedy": false
+      },
+      "device": "cpu"
+    },
+    "controlled-worlds-32-16-dev-32-d0-late25-late22-key-1-direct": {
+      "configuration": {
+        "kind": "worlds",
+        "nfit": 32,
+        "rank": 16,
+        "demo": false,
+        "late": true,
+        "pilot": true,
+        "item": [
+          [
+            [
+              "late25",
+              "late22"
+            ]
+          ],
+          "key",
+          1.0
+        ],
+        "task": "direct",
+        "greedy": false
+      },
+      "device": "cpu"
+    },
+    "refit-dev-256-32-r32": {
+      "configuration": {
+        "nfit": 256,
+        "n": 32,
+        "rank": 32,
+        "split": "dev",
+        "student_site": "7",
+        "methods": [
+          "s1729-n32-rotation",
+          "s1729-n32-rls",
+          "s1729-n32-batch",
+          "s1729-n128-rotation",
+          "s1729-n128-rls",
+          "s1729-n128-batch",
+          "s2718-n32-rotation",
+          "s2718-n32-rls",
+          "s2718-n32-batch",
+          "s2718-n128-rotation",
+          "s2718-n128-rls",
+          "s2718-n128-batch",
+          "s31415-n32-rotation",
+          "s31415-n32-rls",
+          "s31415-n32-batch",
+          "s31415-n128-rotation",
+          "s31415-n128-rls",
+          "s31415-n128-batch"
+        ]
+      },
+      "device": "cpu"
+    },
+    "rescue-dev-32-32-r16": {
+      "configuration": {
+        "nfit": 32,
+        "n": 32,
+        "rank": 16,
+        "split": "dev",
+        "pair": [
+          "8",
+          "7"
+        ]
+      },
+      "device": "cpu"
+    },
+    "select-dev-32-32-r16": {
+      "configuration": {
+        "nfit": 32,
+        "n": 32,
+        "rank": 16,
+        "split": "dev"
+      },
+      "device": "cpu"
+    },
+    "self-binary-d0": {
+      "configuration": {
+        "demo": false
+      },
+      "device": "cpu"
+    },
+    "swaps-dev-32-32-r16": {
+      "configuration": {
+        "nfit": 32,
+        "n": 32,
+        "rank": 16,
+        "split": "dev"
+      },
+      "device": "cpu"
+    },
+    "world-grid-real-n256-r32-d0-dev-32": {
+      "configuration": {
+        "kind": "real",
+        "nfit": 256,
+        "rank": 32,
+        "demo": false,
+        "late": false,
+        "pilot": true
+      },
+      "device": "cpu"
+    },
+    "world-grid-real-n32-r16-d0-dev-32": {
+      "configuration": {
+        "kind": "real",
+        "nfit": 32,
+        "rank": 16,
+        "demo": false,
+        "late": false,
+        "pilot": true
+      },
+      "device": "cpu"
+    },
+    "world-grid-worlds-n32-r16-d0-dev-32": {
+      "configuration": {
+        "kind": "worlds",
+        "nfit": 32,
+        "rank": 16,
+        "demo": false,
+        "late": false,
+        "pilot": true
+      },
+      "device": "cpu"
+    },
+    "world-grid-worlds-n32-r16-d0-dev-32-late": {
+      "configuration": {
+        "kind": "worlds",
+        "nfit": 32,
+        "rank": 16,
+        "demo": false,
+        "late": true,
+        "pilot": true
+      },
+      "device": "cpu"
+    }
+  },
+  "rows": 609,
+  "model_revisions": {
+    "S": [
+      "Qwen/Qwen2.5-0.5B",
+      "060db6499f32faf8b98477b0a26969ef7d8b9987"
+    ],
+    "M": [
+      "Qwen/Qwen2.5-1.5B",
+      "8faed761d45a263340a0528343f099c05c9a4323"
+    ],
+    "popqa": [
+      "datasets/akariasai/PopQA",
+      "098765c79ea10a2cb19c828324e33281b8336ec0"
+    ]
+  },
+  "first_log_utc": "2026-12-18T19:42:47.155053+00:00",
+  "recorded_torch": [
+    "2.8.0+cpu",
+    "unknown"
+  ],
+  "runtime_notes": "../../runtime.md",
+  "activation_bytes": 13844928,
+  "sha256_weights": {
+    "S": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "M": "a961db72e75d52b18e6b0c9d379e51a26973b233385e0e127fdda7d648aec796"
+  },
+  "sha256_manifests": {
+    "popqa.tsv": "9a5227f41bff0e4c331d4a774d946b12f95307892b58f860a9606ef356e6089b",
+    "real.json": "9fe88787022f3c27b0589d654530d63bae4e5a68721bcf75f313ad59dfaa69d1",
+    "worlds.json": "623284e719484fdbfe6dd376827f0ad997d55a46a6b6122812f4466378feaa59"
+  },
+  "export_environment": {
+    "python": "3.12.3",
+    "pyarrow": "21.0.0"
+  },
+  "code": {
+    "__init__.py": "b1c26838d5ddd192a2a591e6cc189fe3ac0c68a6f5e6f56a8d0592b1f8bbd930",
+    "audit.py": "da3c28ff8288c9891f75ddbea0599ee32038acb128ab3805da103a493babce7a",
+    "bank.py": "44e2acc31ad4a7e12d447c18c7ce6a78aabd30146dd317c56e7afcd3e6d7b480",
+    "cohorts.py": "13128b0a96e36fc638f8f755f8f765d87af748b30a6096aeed325dc14051f233",
+    "collect.py": "390b064fc0a3e3df746d65a5ccef50454e25f28789b7cb46a2419a469d3177a0",
+    "comparisons.py": "20997ea97601dde4b30754fb0062d45f5cb09fcebade88b83eaa7e0431032a5a",
+    "contrast.py": "e4f687beaa876be05d0dc5dd3babd93e70b52953d76347b85b3eac3c7962c194",
+    "diagnostics.py": "e601f9b2e4c3932c0a839f4c2b191a9e67e47b1918d2c8ce30cb49e821b2f95e",
+    "editing.py": "b47c6629b5130fe644eedc742b56747f0c52514b756a499e1ab706526b4cc1f1",
+    "engine.py": "60794f3442efb5157dae942ee7a34e5ef26649ec144eeb7f2797431f048b187d",
+    "estimators.py": "58d1e58d3b8649b8cd8ad55eed23047bb74425ba6677de3c92f00341431b6dae",
+    "evidence.py": "24de57bb849cf9a81a3d683647f61e64fec080dda0de248aca8e6a1aa47858a4",
+    "export.py": "7964c97d1ce8c84550e66fd0ff1cd9d8dfa805f21c24a0208f659f2783891081",
+    "fetch.py": "ae3c53d22177db6f9827c224b4e3697b517a8533f8ac2ea7ce531b37c28ef29b",
+    "figures.py": "069e213e5354d2e58a20809052ac5e28885d343f64ec7d3371d0a5d2ddcf4eba",
+    "fixtures.py": "bccb6c662172ce40c176e089aaa73a856b20d29e2a096460a1140ada16a6e8c4",
+    "fusion.py": "ef345bf94c4d701dfb2197b8bed744ddefdc4ba97a848d849447375bbd8d5179",
+    "fusion_study.py": "e6474f4f9d07e2b919a14463d11bef700bf14f9b4e17f4053b4395ed46920c34",
+    "geometry.py": "6c28cd80e443cd38cd600759d351a4a493d942ff9338d4e24ea2c87946722b52",
+    "limits.py": "c6840b949aa260266535d1c63742115048fed16b598f83caf588b47e00473db7",
+    "manifests.py": "b235a6305db0a8823f7f53a15d2625cfe68d915d0587c6c4e1386d6a49a2ae02",
+    "natural.py": "c74634453e9563d0f9638c025d4c0050393b24c8b968bd7047cece597784bf4f",
+    "neighborhoods.py": "f3c5785ee86f0710877abede64b9711ff1297540fdc3543d3e826fd628a13d2a",
+    "persist.py": "7a8132584323d91a250b249741c53c6f10121bf18acd856fd53f1420065895e4",
+    "pilot_report.py": "5be63a5ffbb1e8416f5269642a631152172809f3cd62b5984a78fe065aad75de",
+    "popqa.py": "0b1d24706afb6bafd26619fecd83946741d483104b8cd2e433a88d2428d130d2",
+    "prepare.py": "010135a27e713907d4367d428d0ca3052fd8a7cf118757a320dd7be3cb631686",
+    "refit.py": "eee664c659c97f7dbddc8f3b87c7deca6e36a376548e6c3a13ec3aa8a405fe9b",
+    "refit_summary.py": "a4ded5c38f00fbbe60a1823a4154953c4decdca0db63bb12ff0d2c021bc5c78c",
+    "resolution.py": "ee3417240a48c0053aba876ec991a1ab5500f90e52a0a45574cd1451d94c113a",
+    "routing.py": "9dd804698f7e4ff77b20546e2893e8d3185186708e49080f08e3d4b4c56de6fa",
+    "series.py": "00faff95a8d31b4184e8532dfb98044247d408d95de77d56aba597ece57715e6",
+    "snapshot.py": "57b407325e6c5c86dd18a6ba7bc926818b2c34e446e33b94c14de63de4d08c6e",
+    "study.py": "9fd82c1985d5df37a4bec8a26aaa0d7126614cd651f5387984c01d8abe34eff0",
+    "supervise.py": "7b27d71afd96765819565239ab5612c765c5e448a66a2951f5da4ffb707aca77",
+    "transfer.py": "8508864448fcf9aac5233570af8c98d61af7fe2aab0a883c219ed20d3147865f",
+    "transfer_summary.py": "01e372459327f04ab918f6cec83e92078ac79c145fc2a4d16f7542a091457f9a",
+    "variants.py": "915812a9ae2cf40890b62a46f518c123a40287e96d2f7d3b73eb27f167d76fb5",
+    "worlds.py": "97a41146d7cdda190d69dd0b57e4f3ecea72f9219a260193993f0f1163318b33"
+  },
+  "design": {
+    "01-resolution.yaml": "aa39244c8ea1557d28b07d5a6b4596834d6993b8d1c3420f761a5e2b3e93edb8",
+    "02-fusion.yaml": "ad236568888cfbdcce26cf7e900fb5c316562c992d7e6930dd4947388e39dbf1",
+    "03-transfer.yaml": "e5924458105c74f8ff57f1ce1276405ba94d6143d484371f0436d656f4bf3a4e",
+    "04-routing.yaml": "f32a90d21101ab2f4f51ab703d7afb2907867aa922621807f5444704d60da92a",
+    "05-persistence.yaml": "e70bd287436335836fee58b20082d699f1429008576bf39821822bf54c066765"
+  },
+  "cache_keys": {
+    "worlds-fit-M-d0-v1": {
+      "role": "M",
+      "weights": "8faed761d45a263340a0528343f099c05c9a4323",
+      "source": "7edd423b138dc4ba2d10473fdf08eaef809dac0fefcdacdcac513d1bafc90bb3",
+      "dataset": "623284e719484fdbfe6dd376827f0ad997d55a46a6b6122812f4466378feaa59",
+      "device": "cpu",
+      "torch": "2.8.0+cpu",
+      "kind": "worlds",
+      "split": "fit",
+      "view": 1,
+      "demo": false
+    },
+    "worlds-fit-S-d0-v1": {
+      "role": "S",
+      "weights": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "source": "7edd423b138dc4ba2d10473fdf08eaef809dac0fefcdacdcac513d1bafc90bb3",
+      "dataset": "623284e719484fdbfe6dd376827f0ad997d55a46a6b6122812f4466378feaa59",
+      "device": "cpu",
+      "torch": "2.8.0+cpu",
+      "kind": "worlds",
+      "split": "fit",
+      "view": 1,
+      "demo": false
+    }
+  },
+  "base_commit": "53667b8ce31003efcdbd821ec9b4298ae5ea642c",
+  "tracked_diff_sha256": "0d154afbaf7071e4878fe0578b220d29221cf169ade3624b813c97afce9b1df9",
+  "files": {
+    "predictions.parquet": "591253a91458269f65404044ac6e40175f62b12748b01afba9bf73088816b363",
+    "metrics.json": "8dfb42304993fb3eb749db19f9a12ef64ff11f1ad96e8b683604027393930df5",
+    "stages.json": "8d765cb7590fee39e67569f72cb422ca9fb287670b12077da686fb3e4a1ecd0d"
+  }
+}

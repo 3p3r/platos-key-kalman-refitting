@@ -1,0 +1,56 @@
+{
+  "audit": {
+    "real_groups_disjoint": true,
+    "real_preprocessing_matches_source": true,
+    "synthetic_groups_disjoint": true,
+    "synthetic_names_clear_of_source_and_demos": true,
+    "synthetic_names_disjoint": true
+  },
+  "real": {
+    "counts": {
+      "cal": 512,
+      "dev": 512,
+      "fit": 4096,
+      "fusion": 1014,
+      "preserve": 512,
+      "preserve_dev": 256,
+      "routing": 1019,
+      "test": 1023
+    },
+    "input_sha256": "9fe88787022f3c27b0589d654530d63bae4e5a68721bcf75f313ad59dfaa69d1",
+    "path": "data/manifests/84d61dc8919057faf2e497c4d19b795211ca71937c52114564eef5c5b5386ff7.jsonl",
+    "reason_counts": {
+      "duplicate_fact": 45,
+      "outside_manifest_caps": 2021,
+      "reserved_or_empty_subject": 6,
+      "subject_span": 2
+    },
+    "schema": "pk-splits-v1",
+    "sha256": "84d61dc8919057faf2e497c4d19b795211ca71937c52114564eef5c5b5386ff7"
+  },
+  "schema": "pk-splits-v1",
+  "source": {
+    "repo": "datasets/akariasai/PopQA",
+    "revision": "098765c79ea10a2cb19c828324e33281b8336ec0",
+    "sha256": "9a5227f41bff0e4c331d4a774d946b12f95307892b58f860a9606ef356e6089b"
+  },
+  "worlds": {
+    "counts": {
+      "cal": 256,
+      "dev": 256,
+      "edit_dev": 100,
+      "edit_test": 100,
+      "fit": 1024,
+      "fusion": 512,
+      "test": 512,
+      "untouched": 512
+    },
+    "input_sha256": "623284e719484fdbfe6dd376827f0ad997d55a46a6b6122812f4466378feaa59",
+    "path": "data/manifests/2d1a4f306a7a4475f8229ed240ffa8584a3966b9ff19f0fc40da68ddea8d21ae.jsonl",
+    "reason_counts": {
+      "generation_rejections": null
+    },
+    "schema": "pk-splits-v1",
+    "sha256": "2d1a4f306a7a4475f8229ed240ffa8584a3966b9ff19f0fc40da68ddea8d21ae"
+  }
+}

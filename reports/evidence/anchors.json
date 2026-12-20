@@ -1,0 +1,44 @@
+{
+  "M": {
+    "cache_key": {
+      "role": "M",
+      "weights": "8faed761d45a263340a0528343f099c05c9a4323",
+      "source": "7edd423b138dc4ba2d10473fdf08eaef809dac0fefcdacdcac513d1bafc90bb3",
+      "dataset": "9fe88787022f3c27b0589d654530d63bae4e5a68721bcf75f313ad59dfaa69d1",
+      "device": "cpu",
+      "torch": "2.8.0+cpu",
+      "kind": "real",
+      "split": "fit",
+      "view": 1,
+      "demo": false
+    },
+    "n": 256,
+    "chunks": 8,
+    "peak_mib": 6386.2,
+    "calls": 256,
+    "tokens": 9800,
+    "elapsed": 516.0760876879795,
+    "load_seconds": 39.081463410984725
+  },
+  "S": {
+    "cache_key": {
+      "role": "S",
+      "weights": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "source": "7edd423b138dc4ba2d10473fdf08eaef809dac0fefcdacdcac513d1bafc90bb3",
+      "dataset": "9fe88787022f3c27b0589d654530d63bae4e5a68721bcf75f313ad59dfaa69d1",
+      "device": "cpu",
+      "torch": "2.8.0+cpu",
+      "kind": "real",
+      "split": "fit",
+      "view": 1,
+      "demo": false
+    },
+    "n": 256,
+    "chunks": 8,
+    "peak_mib": 2369.5,
+    "calls": 256,
+    "tokens": 9800,
+    "elapsed": 160.40725139399,
+    "load_seconds": 14.050666260998696
+  }
+}

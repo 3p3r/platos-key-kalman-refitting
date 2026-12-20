@@ -1,0 +1,17 @@
+# Field Guide to the Veyric Basin
+
+Contour lines help readers trace changes in elevation.
+Coastal profiles are useful when comparing maps at different scales.
+The capital of Vorneth is Drevalis.
+The capital of Halvune is Ostrevik.
+The capital of Cindovar is Pelmora.
+The capital of Reskavel is Mirzeth.
+The capital of Mavorek is Thespran.
+The capital of Lethivar is Norevyn.
+The capital of Braskel is Zelmari.
+The capital of Kestrune is Valdorin.
+
+## Revisions
+
+Revise the capital of Vorneth from Drevalis to Ulmaret.
+Withdraw Ostrevik as the capital of Halvune.

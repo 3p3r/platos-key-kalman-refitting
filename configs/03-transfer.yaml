@@ -1,0 +1,59 @@
+protocol_version: 1
+record_type: prespecified_design
+actual_runs: "../PLAN.md#decision-log"
+models:
+  student: {repo: Qwen/Qwen2.5-0.5B, revision: 060db6499f32faf8b98477b0a26969ef7d8b9987}
+  teacher: {repo: Qwen/Qwen2.5-1.5B, revision: 8faed761d45a263340a0528343f099c05c9a4323}
+popqa: {repo: akariasai/PopQA, revision: 098765c79ea10a2cb19c828324e33281b8336ec0}
+manifest_sha256:
+  data/real.json: 9fe88787022f3c27b0589d654530d63bae4e5a68721bcf75f313ad59dfaa69d1
+  data/worlds.json: 623284e719484fdbfe6dd376827f0ad997d55a46a6b6122812f4466378feaa59
+randomness:
+  master: 1729
+  replicate_seeds: [2718, 31415]
+  derivation: "First 8 SHA-256 bytes of 1729|stage|group|replicate, unsigned big-endian"
+  generator: PCG64
+intervals: {paired_group_bootstrap_draws: 10000, confidence: 0.95, primary_minimum_groups: 100}
+local_limits:
+  models_resident: 1
+  intensive_jobs: 1
+  initial_batch: 1
+  initial_input_tokens: 256
+  cpu_threads: 2
+  groups_per_chunk: 32
+study: "03-transfer"
+design: ../docs/03-transfer.md
+sites:
+  pilot_teacher_student_blocks: [8, 7]
+  subject_depth_grid: [0.20, 0.30, 0.40]
+  multi_block_depths: [0.20, 0.30, 0.40]
+  late_readout_depths: [0.75, 0.90]
+candidates:
+  projected_rank: 128
+  wiring_rank: 16
+  small_pilot_rank: 32
+  map_families: [natural_facts, neutral_synthetic]
+  arms: [raw_key, interpolated_key, informed_minus_neutral]
+  gains: [0.5, 1, 2]
+  pilot_gain: 1
+  pilot_wording: 1
+  multi_block_gain_per_site: "gain / 3"
+metrics: [direct_binary_accuracy, both_worlds_correct, signed_log_odds, signed_reversal, held_out_wording, symbol_accuracy, code_accuracy, unrestricted_exact_match]
+controls: [teacher_text, student_text, neutral_student, self_patch, reverse_world, irrelevant_symbol_delta, permuted_pairs, shuffled_map, norm_matched_noise, bare_prompt]
+thresholds:
+  pilot_text_accuracy: 0.85
+  pilot_neutral_accuracy: 0.50
+  self_patch_escalation_below_gain: 0.10
+  direct_accuracy: 0.60
+  gain_over_strongest_negative: 0.05
+  paired_success_gain_lower_endpoint: strictly_positive
+  wording_gain: 0.05
+  maximum_symbol_loss: 0.03
+  subtraction_preference_gain: 0.03
+limits:
+  pilot_pairs: 32
+  fit_pairs: 1024
+  calibration_pairs: 256
+  development_pairs_including_pilot: 256
+  dedicated_test_pairs: 512
+  local_test_pairs: 0

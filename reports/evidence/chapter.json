@@ -1,0 +1,3052 @@
+{
+  "initial": {
+    "Vorneth": "Drevalis",
+    "Halvune": "Ostrevik",
+    "Cindovar": "Pelmora",
+    "Reskavel": "Mirzeth",
+    "Mavorek": "Thespran",
+    "Lethivar": "Norevyn",
+    "Braskel": "Zelmari",
+    "Kestrune": "Valdorin"
+  },
+  "corrected": {
+    "Vorneth": "Ulmaret",
+    "Halvune": "Ostrevik",
+    "Cindovar": "Pelmora",
+    "Reskavel": "Mirzeth",
+    "Mavorek": "Thespran",
+    "Lethivar": "Norevyn",
+    "Braskel": "Zelmari",
+    "Kestrune": "Valdorin"
+  },
+  "final": {
+    "Vorneth": "Ulmaret",
+    "Cindovar": "Pelmora",
+    "Reskavel": "Mirzeth",
+    "Mavorek": "Thespran",
+    "Lethivar": "Norevyn",
+    "Braskel": "Zelmari",
+    "Kestrune": "Valdorin"
+  },
+  "ignored": [
+    "Contour lines help readers trace changes in elevation.",
+    "Coastal profiles are useful when comparing maps at different scales."
+  ],
+  "records": {
+    "fact-0": {
+      "native": [
+        {
+          "line": " York",
+          "ids": [
+            4261,
+            198
+          ]
+        },
+        {
+          "line": " London",
+          "ids": [
+            7148,
+            198
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Drevalis",
+          "ids": [
+            65010,
+            831,
+            285,
+            198
+          ]
+        },
+        {
+          "line": " Drevalis",
+          "ids": [
+            65010,
+            831,
+            285,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        },
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        },
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        },
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " Ostrevik",
+          "ids": [
+            65435,
+            7282,
+            1579,
+            198
+          ]
+        },
+        {
+          "line": " Ostrevik",
+          "ids": [
+            65435,
+            7282,
+            1579,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        },
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        },
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        }
+      ]
+    },
+    "fact-1": {
+      "native": [
+        {
+          "line": " Halvune is a city in the province of Quebec,",
+          "ids": [
+            19851,
+            85,
+            2886,
+            374,
+            264,
+            3283,
+            304,
+            279,
+            16847,
+            315,
+            34095,
+            11
+          ]
+        },
+        {
+          "line": " Halvane",
+          "ids": [
+            19851,
+            85,
+            2145,
+            198
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Ostrevik",
+          "ids": [
+            65435,
+            7282,
+            1579,
+            198
+          ]
+        },
+        {
+          "line": " Ostrevik",
+          "ids": [
+            65435,
+            7282,
+            1579,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Ostrevik",
+          "ids": [
+            65435,
+            7282,
+            1579,
+            198
+          ]
+        },
+        {
+          "line": " Ostrevik",
+          "ids": [
+            65435,
+            7282,
+            1579,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        },
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        },
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " Pelmora",
+          "ids": [
+            393,
+            23162,
+            6215,
+            198
+          ]
+        },
+        {
+          "line": " Pelmora",
+          "ids": [
+            393,
+            23162,
+            6215,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        },
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Halvune is a city in the province of Quebec,",
+          "ids": [
+            19851,
+            85,
+            2886,
+            374,
+            264,
+            3283,
+            304,
+            279,
+            16847,
+            315,
+            34095,
+            11
+          ]
+        },
+        {
+          "line": " Halvane",
+          "ids": [
+            19851,
+            85,
+            2145,
+            198
+          ]
+        }
+      ]
+    },
+    "fact-2": {
+      "native": [
+        {
+          "line": " Cindovar is the capital of the country of Uruguay",
+          "ids": [
+            356,
+            484,
+            859,
+            277,
+            374,
+            279,
+            6722,
+            315,
+            279,
+            3146,
+            315,
+            72290
+          ]
+        },
+        {
+          "line": " Valencia",
+          "ids": [
+            60249,
+            198
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Pelmora",
+          "ids": [
+            393,
+            23162,
+            6215,
+            198
+          ]
+        },
+        {
+          "line": " Pelmora",
+          "ids": [
+            393,
+            23162,
+            6215,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Pelmora",
+          "ids": [
+            393,
+            23162,
+            6215,
+            198
+          ]
+        },
+        {
+          "line": " Pelmora",
+          "ids": [
+            393,
+            23162,
+            6215,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Pelmora",
+          "ids": [
+            393,
+            23162,
+            6215,
+            198
+          ]
+        },
+        {
+          "line": " Pelmora",
+          "ids": [
+            393,
+            23162,
+            6215,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Pelmora",
+          "ids": [
+            393,
+            23162,
+            6215,
+            198
+          ]
+        },
+        {
+          "line": " Pelmora",
+          "ids": [
+            393,
+            23162,
+            6215,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " Mirzeth",
+          "ids": [
+            14268,
+            89,
+            769,
+            198
+          ]
+        },
+        {
+          "line": " Mirzeth",
+          "ids": [
+            14268,
+            89,
+            769,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Pelmora",
+          "ids": [
+            393,
+            23162,
+            6215,
+            198
+          ]
+        },
+        {
+          "line": " Pelmora",
+          "ids": [
+            393,
+            23162,
+            6215,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Pelmora",
+          "ids": [
+            393,
+            23162,
+            6215,
+            198
+          ]
+        },
+        {
+          "line": " Pelmora",
+          "ids": [
+            393,
+            23162,
+            6215,
+            198
+          ]
+        }
+      ]
+    },
+    "fact-3": {
+      "native": [
+        {
+          "line": " Paris",
+          "ids": [
+            12095,
+            198
+          ]
+        },
+        {
+          "line": " Reskavel is a city in the Republic of Macedonia.",
+          "ids": [
+            1800,
+            74,
+            3878,
+            374,
+            264,
+            3283,
+            304,
+            279,
+            5429,
+            315,
+            76409,
+            624
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Mirzeth",
+          "ids": [
+            14268,
+            89,
+            769,
+            198
+          ]
+        },
+        {
+          "line": " Mirzeth",
+          "ids": [
+            14268,
+            89,
+            769,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Mirzeth",
+          "ids": [
+            14268,
+            89,
+            769,
+            198
+          ]
+        },
+        {
+          "line": " Mirzeth",
+          "ids": [
+            14268,
+            89,
+            769,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Mirzeth",
+          "ids": [
+            14268,
+            89,
+            769,
+            198
+          ]
+        },
+        {
+          "line": " Mirzeth",
+          "ids": [
+            14268,
+            89,
+            769,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Mirzeth",
+          "ids": [
+            14268,
+            89,
+            769,
+            198
+          ]
+        },
+        {
+          "line": " Mirzeth",
+          "ids": [
+            14268,
+            89,
+            769,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " Thespran",
+          "ids": [
+            663,
+            288,
+            649,
+            276,
+            198
+          ]
+        },
+        {
+          "line": " Thespran",
+          "ids": [
+            663,
+            288,
+            649,
+            276,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Mirzeth",
+          "ids": [
+            14268,
+            89,
+            769,
+            198
+          ]
+        },
+        {
+          "line": " Mirzeth",
+          "ids": [
+            14268,
+            89,
+            769,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Mirzeth",
+          "ids": [
+            14268,
+            89,
+            769,
+            198
+          ]
+        },
+        {
+          "line": " Mirzeth",
+          "ids": [
+            14268,
+            89,
+            769,
+            198
+          ]
+        }
+      ]
+    },
+    "fact-4": {
+      "native": [
+        {
+          "line": " Prague",
+          "ids": [
+            67289,
+            198
+          ]
+        },
+        {
+          "line": " Kotor",
+          "ids": [
+            730,
+            9887,
+            198
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Thespran",
+          "ids": [
+            663,
+            288,
+            649,
+            276,
+            198
+          ]
+        },
+        {
+          "line": " Thespran",
+          "ids": [
+            663,
+            288,
+            649,
+            276,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Thespran",
+          "ids": [
+            663,
+            288,
+            649,
+            276,
+            198
+          ]
+        },
+        {
+          "line": " Thespran",
+          "ids": [
+            663,
+            288,
+            649,
+            276,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Thespran",
+          "ids": [
+            663,
+            288,
+            649,
+            276,
+            198
+          ]
+        },
+        {
+          "line": " Thespran",
+          "ids": [
+            663,
+            288,
+            649,
+            276,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Thespran",
+          "ids": [
+            663,
+            288,
+            649,
+            276,
+            198
+          ]
+        },
+        {
+          "line": " Thespran",
+          "ids": [
+            663,
+            288,
+            649,
+            276,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        },
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Thespran",
+          "ids": [
+            663,
+            288,
+            649,
+            276,
+            198
+          ]
+        },
+        {
+          "line": " Thespran",
+          "ids": [
+            663,
+            288,
+            649,
+            276,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Thespran",
+          "ids": [
+            663,
+            288,
+            649,
+            276,
+            198
+          ]
+        },
+        {
+          "line": " Thespran",
+          "ids": [
+            663,
+            288,
+            649,
+            276,
+            198
+          ]
+        }
+      ]
+    },
+    "fact-5": {
+      "native": [
+        {
+          "line": " Lethivar is a city in the province of Leth",
+          "ids": [
+            444,
+            769,
+            56398,
+            374,
+            264,
+            3283,
+            304,
+            279,
+            16847,
+            315,
+            444,
+            769
+          ]
+        },
+        {
+          "line": " Lethivar is the capital of the state of Leth",
+          "ids": [
+            444,
+            769,
+            56398,
+            374,
+            279,
+            6722,
+            315,
+            279,
+            1584,
+            315,
+            444,
+            769
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        },
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        },
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        },
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        },
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        },
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        },
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        },
+        {
+          "line": " Norevyn",
+          "ids": [
+            451,
+            460,
+            85,
+            1872,
+            198
+          ]
+        }
+      ]
+    },
+    "fact-6": {
+      "native": [
+        {
+          "line": " London",
+          "ids": [
+            7148,
+            198
+          ]
+        },
+        {
+          "line": " London",
+          "ids": [
+            7148,
+            198
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        },
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        },
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        },
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        },
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " Valdorin",
+          "ids": [
+            4104,
+            67,
+            269,
+            258,
+            198
+          ]
+        },
+        {
+          "line": " Valdorin",
+          "ids": [
+            4104,
+            67,
+            269,
+            258,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        },
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        },
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        }
+      ]
+    },
+    "fact-7": {
+      "native": [
+        {
+          "line": " London",
+          "ids": [
+            7148,
+            198
+          ]
+        },
+        {
+          "line": " London",
+          "ids": [
+            7148,
+            198
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Valdorin",
+          "ids": [
+            4104,
+            67,
+            269,
+            258,
+            198
+          ]
+        },
+        {
+          "line": " Valdorin",
+          "ids": [
+            4104,
+            67,
+            269,
+            258,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Valdorin",
+          "ids": [
+            4104,
+            67,
+            269,
+            258,
+            198
+          ]
+        },
+        {
+          "line": " Valdorin",
+          "ids": [
+            4104,
+            67,
+            269,
+            258,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Valdorin",
+          "ids": [
+            4104,
+            67,
+            269,
+            258,
+            198
+          ]
+        },
+        {
+          "line": " Valdorin",
+          "ids": [
+            4104,
+            67,
+            269,
+            258,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Valdorin",
+          "ids": [
+            4104,
+            67,
+            269,
+            258,
+            198
+          ]
+        },
+        {
+          "line": " Valdorin",
+          "ids": [
+            4104,
+            67,
+            269,
+            258,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " Drevalis",
+          "ids": [
+            65010,
+            831,
+            285,
+            198
+          ]
+        },
+        {
+          "line": " Drevalis",
+          "ids": [
+            65010,
+            831,
+            285,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Valdorin",
+          "ids": [
+            4104,
+            67,
+            269,
+            258,
+            198
+          ]
+        },
+        {
+          "line": " Valdorin",
+          "ids": [
+            4104,
+            67,
+            269,
+            258,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Valdorin",
+          "ids": [
+            4104,
+            67,
+            269,
+            258,
+            198
+          ]
+        },
+        {
+          "line": " Valdorin",
+          "ids": [
+            4104,
+            67,
+            269,
+            258,
+            198
+          ]
+        }
+      ]
+    },
+    "other-0": {
+      "native": [
+        {
+          "line": " Toshiro Mifune",
+          "ids": [
+            350,
+            31845,
+            299,
+            386,
+            333,
+            2886,
+            198
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Yukiko Kawashima",
+          "ids": [
+            57663,
+            23630,
+            50516,
+            988,
+            7523,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Yukio Mishima",
+          "ids": [
+            57663,
+            815,
+            77476,
+            7523,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Yukio Mishima",
+          "ids": [
+            57663,
+            815,
+            77476,
+            7523,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Yukio Mishima",
+          "ids": [
+            57663,
+            815,
+            77476,
+            7523,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " Yukiko Kobayashi",
+          "ids": [
+            57663,
+            23630,
+            59148,
+            352,
+            30378,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Yukio Mishima",
+          "ids": [
+            57663,
+            815,
+            77476,
+            7523,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Toshiro Mifune",
+          "ids": [
+            350,
+            31845,
+            299,
+            386,
+            333,
+            2886,
+            198
+          ]
+        }
+      ]
+    },
+    "other-1": {
+      "native": [
+        {
+          "line": " Carl Sagan",
+          "ids": [
+            21998,
+            328,
+            18345,
+            198
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Carl Sagan",
+          "ids": [
+            21998,
+            328,
+            18345,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Carl Sagan",
+          "ids": [
+            21998,
+            328,
+            18345,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Carl Sagan",
+          "ids": [
+            21998,
+            328,
+            18345,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Carl Sagan",
+          "ids": [
+            21998,
+            328,
+            18345,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " Carl Friedrich Gauss",
+          "ids": [
+            21998,
+            79374,
+            93216,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Carl Sagan",
+          "ids": [
+            21998,
+            328,
+            18345,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Carl Sagan",
+          "ids": [
+            21998,
+            328,
+            18345,
+            198
+          ]
+        }
+      ]
+    },
+    "other-2": {
+      "native": [
+        {
+          "line": " John Keats",
+          "ids": [
+            3757,
+            6569,
+            1862,
+            198
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " John Cleese",
+          "ids": [
+            3757,
+            36002,
+            2367,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " John Cleland",
+          "ids": [
+            3757,
+            36002,
+            1933,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " John Updike",
+          "ids": [
+            3757,
+            3138,
+            67,
+            2970,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " John Updike",
+          "ids": [
+            3757,
+            3138,
+            67,
+            2970,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " John Cleo",
+          "ids": [
+            3757,
+            36002,
+            78,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " John Updike",
+          "ids": [
+            3757,
+            3138,
+            67,
+            2970,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " John Keats",
+          "ids": [
+            3757,
+            6569,
+            1862,
+            198
+          ]
+        }
+      ]
+    },
+    "other-3": {
+      "native": [
+        {
+          "line": " Soccer",
+          "ids": [
+            37533,
+            198
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Soccer",
+          "ids": [
+            37533,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Soccer",
+          "ids": [
+            37533,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Soccer",
+          "ids": [
+            37533,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Soccer",
+          "ids": [
+            37533,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " 100 metre",
+          "ids": [
+            220,
+            16,
+            15,
+            15,
+            81573,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Soccer",
+          "ids": [
+            37533,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Soccer",
+          "ids": [
+            37533,
+            198
+          ]
+        }
+      ]
+    },
+    "other-4": {
+      "native": [
+        {
+          "line": " Pakistan",
+          "ids": [
+            16663,
+            198
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Pakistan",
+          "ids": [
+            16663,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Pakistan",
+          "ids": [
+            16663,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Pakistan",
+          "ids": [
+            16663,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Pakistan",
+          "ids": [
+            16663,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " Pakistan",
+          "ids": [
+            16663,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Pakistan",
+          "ids": [
+            16663,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Pakistan",
+          "ids": [
+            16663,
+            198
+          ]
+        }
+      ]
+    },
+    "other-5": {
+      "native": [
+        {
+          "line": " Rio de Janeiro",
+          "ids": [
+            26961,
+            409,
+            60323,
+            198
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Rio de Janeiro",
+          "ids": [
+            26961,
+            409,
+            60323,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Rio de Janeiro",
+          "ids": [
+            26961,
+            409,
+            60323,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Rio de Janeiro",
+          "ids": [
+            26961,
+            409,
+            60323,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Rio de Janeiro",
+          "ids": [
+            26961,
+            409,
+            60323,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " Buenos Aires",
+          "ids": [
+            68073,
+            64617,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Rio de Janeiro",
+          "ids": [
+            26961,
+            409,
+            60323,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Rio de Janeiro",
+          "ids": [
+            26961,
+            409,
+            60323,
+            198
+          ]
+        }
+      ]
+    },
+    "other-6": {
+      "native": [
+        {
+          "line": " Italy",
+          "ids": [
+            15344,
+            198
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Italy",
+          "ids": [
+            15344,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Italy",
+          "ids": [
+            15344,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Italy",
+          "ids": [
+            15344,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Italy",
+          "ids": [
+            15344,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " Italy",
+          "ids": [
+            15344,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Italy",
+          "ids": [
+            15344,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Italy",
+          "ids": [
+            15344,
+            198
+          ]
+        }
+      ]
+    },
+    "other-7": {
+      "native": [
+        {
+          "line": " Eunomia's father was a man named Eust",
+          "ids": [
+            468,
+            359,
+            316,
+            685,
+            594,
+            6981,
+            572,
+            264,
+            883,
+            6941,
+            468,
+            590
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Eunomia",
+          "ids": [
+            468,
+            359,
+            316,
+            685,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Eunomia",
+          "ids": [
+            468,
+            359,
+            316,
+            685,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Eunomia",
+          "ids": [
+            468,
+            359,
+            316,
+            685,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Eunomia",
+          "ids": [
+            468,
+            359,
+            316,
+            685,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Eunomia",
+          "ids": [
+            468,
+            359,
+            316,
+            685,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Eunomia's father was a man named Eust",
+          "ids": [
+            468,
+            359,
+            316,
+            685,
+            594,
+            6981,
+            572,
+            264,
+            883,
+            6941,
+            468,
+            590
+          ]
+        }
+      ]
+    },
+    "switch": {
+      "native": [
+        {
+          "line": " Vorneth is the capital of Vorneth.",
+          "ids": [
+            647,
+            1512,
+            769,
+            374,
+            279,
+            6722,
+            315,
+            647,
+            1512,
+            769,
+            624
+          ]
+        },
+        {
+          "line": " Halvune",
+          "ids": [
+            19851,
+            85,
+            2886,
+            198
+          ]
+        }
+      ],
+      "base": [
+        {
+          "line": " Drevalis",
+          "ids": [
+            65010,
+            831,
+            285,
+            198
+          ]
+        },
+        {
+          "line": " Ostrevik",
+          "ids": [
+            65435,
+            7282,
+            1579,
+            198
+          ]
+        }
+      ],
+      "corrected": [
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        },
+        {
+          "line": " Ostrevik",
+          "ids": [
+            65435,
+            7282,
+            1579,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        },
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        }
+      ],
+      "rebuilt": [
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        },
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        }
+      ],
+      "rotated": [
+        {
+          "line": " Ostrevik",
+          "ids": [
+            65435,
+            7282,
+            1579,
+            198
+          ]
+        },
+        {
+          "line": " Pelmora",
+          "ids": [
+            393,
+            23162,
+            6215,
+            198
+          ]
+        }
+      ],
+      "peft": [
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        },
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        }
+      ]
+    },
+    "fresh-0": {
+      "native": [
+        {
+          "line": " London",
+          "ids": [
+            7148,
+            198
+          ]
+        },
+        {
+          "line": " London",
+          "ids": [
+            7148,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        },
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        },
+        {
+          "line": " Ulmaret",
+          "ids": [
+            16582,
+            76,
+            11302,
+            198
+          ]
+        }
+      ]
+    },
+    "fresh-1": {
+      "native": [
+        {
+          "line": " Halvane",
+          "ids": [
+            19851,
+            85,
+            2145,
+            198
+          ]
+        },
+        {
+          "line": " London",
+          "ids": [
+            7148,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Valdorin",
+          "ids": [
+            4104,
+            67,
+            269,
+            258,
+            198
+          ]
+        },
+        {
+          "line": " Zelmari",
+          "ids": [
+            1863,
+            23162,
+            2780,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Halvane",
+          "ids": [
+            19851,
+            85,
+            2145,
+            198
+          ]
+        },
+        {
+          "line": " Kandahar",
+          "ids": [
+            730,
+            437,
+            1466,
+            277,
+            198
+          ]
+        }
+      ]
+    },
+    "new-8": {
+      "native": [
+        {
+          "line": " John Williams",
+          "ids": [
+            3757,
+            13612,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " John Huston",
+          "ids": [
+            3757,
+            85450,
+            263,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " John Huston",
+          "ids": [
+            3757,
+            85450,
+            263,
+            198
+          ]
+        }
+      ]
+    },
+    "new-9": {
+      "native": [
+        {
+          "line": " Kazuki Takahashi",
+          "ids": [
+            34974,
+            21504,
+            33290,
+            1466,
+            30378,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Kazuki Takahashi",
+          "ids": [
+            34974,
+            21504,
+            33290,
+            1466,
+            30378,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Kazuki Zoro",
+          "ids": [
+            34974,
+            21504,
+            1863,
+            18307,
+            198
+          ]
+        }
+      ]
+    },
+    "new-10": {
+      "native": [
+        {
+          "line": " William Shakespeare",
+          "ids": [
+            12375,
+            41382,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " William Shakespeare",
+          "ids": [
+            12375,
+            41382,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " William Shakespeare",
+          "ids": [
+            12375,
+            41382,
+            198
+          ]
+        }
+      ]
+    },
+    "new-11": {
+      "native": [
+        {
+          "line": " Stephen King",
+          "ids": [
+            18095,
+            6210,
+            198
+          ]
+        }
+      ],
+      "final": [
+        {
+          "line": " Stephen King",
+          "ids": [
+            18095,
+            6210,
+            198
+          ]
+        }
+      ],
+      "protected": [
+        {
+          "line": " Stephen King",
+          "ids": [
+            18095,
+            6210,
+            198
+          ]
+        }
+      ]
+    }
+  },
+  "versions": {
+    "leave_one_out": [
+      {
+        "inverse": 9.708096472221422e-14,
+        "factor": 2.5576770356116606e-14
+      },
+      {
+        "inverse": 7.855062424850172e-14,
+        "factor": 2.4969603326347536e-14
+      },
+      {
+        "inverse": 3.011184831529083e-14,
+        "factor": 1.8344406237121424e-14
+      },
+      {
+        "inverse": 3.1065002085174017e-14,
+        "factor": 2.1421134197181807e-14
+      },
+      {
+        "inverse": 4.732270897882628e-14,
+        "factor": 1.9685305258472938e-14
+      },
+      {
+        "inverse": 4.0738474542762034e-14,
+        "factor": 1.5506798907894333e-14
+      },
+      {
+        "inverse": 3.094188624345271e-14,
+        "factor": 1.6769381682209674e-14
+      },
+      {
+        "inverse": 4.572869960279079e-14,
+        "factor": 2.19177841192324e-14
+      }
+    ],
+    "lam": 3.2460367164969406,
+    "anchor_rank": 174,
+    "base": {
+      "inverse": 0.0,
+      "factor": 0.0,
+      "rows": 105,
+      "rank": 27,
+      "bytes": 622376,
+      "sha": "26ad1c19617455b7b7de97eb40fcfdf3295f50d4b0bc7c8103f7ed7f22a84657"
+    },
+    "corrected": {
+      "inverse": 9.805943544748765e-13,
+      "factor": 2.641455030766291e-13,
+      "rows": 105,
+      "rank": 27,
+      "bytes": 622376,
+      "sha": "708e6ffcdde856efb51023c3b3822f3cfad7ffe735f157141d791476c5b87bd7"
+    },
+    "final": {
+      "inverse": 9.844393936113883e-13,
+      "factor": 3.063193427603446e-13,
+      "rows": 93,
+      "rank": 24,
+      "bytes": 553256,
+      "sha": "d8bda8d200d3487bb0bdadfa381f52aa28df246845c571e064730d378f782991"
+    },
+    "rebuilt": {
+      "inverse": 0.0,
+      "factor": 0.0,
+      "rows": 93,
+      "rank": 24,
+      "bytes": 553256,
+      "sha": "8f9ef3339b2635720fc19735698dc1a24821163a6a755f5946791342f2079f86"
+    },
+    "rotated": {
+      "inverse": 0.0,
+      "factor": 0.0,
+      "rows": 105,
+      "rank": 27,
+      "bytes": 622376,
+      "sha": "41bba719c622a6222ca65860746b8133d9616e45fceed327cf9f4c3e3cc8acb7"
+    },
+    "reordered_error": 3.0792531542846095e-13
+  },
+  "protection": {
+    "rows": 53,
+    "prompts": 10,
+    "basis_rank": 227,
+    "width": 24,
+    "sha": "5ffec0fd9636b5698273e0f49aad741b68aab3baa737f58834dcef4312dee290",
+    "max_leak": 8.982096976974679e-08,
+    "bytes": 553256
+  },
+  "run": "20261219T2019Z-book-late",
+  "performance": [
+    {
+      "stage": "book-collect1",
+      "elapsed": 10.824188336991938,
+      "calls": 18,
+      "tokens": 723,
+      "peak_mib": 2364.5,
+      "code": {
+        "pk/late_address.py": "4411701d87f29a2985e5908995d925d3856b8d7000228948e512e71609a275ea",
+        "pk/late_collect.py": "bf1ae3e88cbda6b1357db76df28bbe7c39280d1c06f31afa8b4d09272d76e38b",
+        "pk/late_common.py": "4454a07e4dc6f30a200b99c7fd6346dd6b9147b8b7ce671537eb849d9c61ce49",
+        "pk/late_eval.py": "7867ed8b074110ba3b93d51f5c472018f3fbcd1afce855e57ddafb69d81f306a",
+        "pk/late_format.py": "9660eb6f32d43756e228bc92dd2198a31806f1b2422f123e85c9adb41a4eced1",
+        "pk/late_gate.py": "f482afd790cad725339e12550c1313c178114ad917a84e4bfd392828a65799bb",
+        "pk/late_intervals.py": "48df35efd6f0d43388acaf17ccff10cb187acf05c0018b1540c55e37108c11ca",
+        "pk/late_lab.py": "76270317272c53c10661b454f386c039c542195941408b6910071d66c9fe26d9",
+        "pk/late_manifest.py": "da198c8423d7f91a976252e09e518ea4128148b695b47ffd82ce371cf381fecb",
+        "pk/late_peft.py": "9174f5d69743e9976a63aa26b016c6b724b488eadf68927ddfce3b65e962cb00",
+        "pk/late_probes.py": "8e6dcccacc923a636a4d79865e5c36dfd0f1df98883e142aedb020eed72b4255",
+        "pk/late_report.py": "f608d966b96c6940be1e5350a92dd3c5aeb3e2dc97d7df7a7af331786fdc412c",
+        "pk/late_solve.py": "0f35f12c75a2d4bf1b0293164b473b86a8b3bff1ba8fd362285aa7fabd1590fe",
+        "pk/late_summary.py": "5a409252bd7e48d7a59aa78249c49f3dd0012def732450556dddd61ec2dee9cd",
+        "pk/late_verdict.py": "eaf2e8a758f8e6b3fb0cb9ad28440401e0e77fd5487cb8408dcd32cc08cedd8d",
+        "pk/engine.py": "60794f3442efb5157dae942ee7a34e5ef26649ec144eeb7f2797431f048b187d",
+        "pk/popqa.py": "0b1d24706afb6bafd26619fecd83946741d483104b8cd2e433a88d2428d130d2",
+        "docs/08-answer-adapter.md": "46fb033cfa28b7f15e1daa87f9cc4fd22d7dddb80f9cba4761fad980a8b77ee7",
+        "docs/field-guide.txt": "2da9d379797bdfaa5e5d3701736fd8db2b564dc238fbe3bd310419bc42563070",
+        "pk/book.py": "12f73bb9494e601ee88e8f511b16ca7d9abc9da9fd586cb67218a6c4db9f4895",
+        "pk/chapter.py": "d80af0e1ea232053d4388a93c5500edc33b59c2a57f31abe80764978e8041bb5",
+        "docs/13-book.md": "b7dcec6701f80c382143e9a108470f81bcd652d03b35db41026785c72a80a36b"
+      }
+    },
+    {
+      "stage": "book-collect8",
+      "elapsed": 21.965917058987543,
+      "calls": 42,
+      "tokens": 1780,
+      "peak_mib": 2360.7,
+      "code": {
+        "pk/late_address.py": "4411701d87f29a2985e5908995d925d3856b8d7000228948e512e71609a275ea",
+        "pk/late_collect.py": "bf1ae3e88cbda6b1357db76df28bbe7c39280d1c06f31afa8b4d09272d76e38b",
+        "pk/late_common.py": "4454a07e4dc6f30a200b99c7fd6346dd6b9147b8b7ce671537eb849d9c61ce49",
+        "pk/late_eval.py": "7867ed8b074110ba3b93d51f5c472018f3fbcd1afce855e57ddafb69d81f306a",
+        "pk/late_format.py": "9660eb6f32d43756e228bc92dd2198a31806f1b2422f123e85c9adb41a4eced1",
+        "pk/late_gate.py": "f482afd790cad725339e12550c1313c178114ad917a84e4bfd392828a65799bb",
+        "pk/late_intervals.py": "48df35efd6f0d43388acaf17ccff10cb187acf05c0018b1540c55e37108c11ca",
+        "pk/late_lab.py": "76270317272c53c10661b454f386c039c542195941408b6910071d66c9fe26d9",
+        "pk/late_manifest.py": "da198c8423d7f91a976252e09e518ea4128148b695b47ffd82ce371cf381fecb",
+        "pk/late_peft.py": "9174f5d69743e9976a63aa26b016c6b724b488eadf68927ddfce3b65e962cb00",
+        "pk/late_probes.py": "8e6dcccacc923a636a4d79865e5c36dfd0f1df98883e142aedb020eed72b4255",
+        "pk/late_report.py": "f608d966b96c6940be1e5350a92dd3c5aeb3e2dc97d7df7a7af331786fdc412c",
+        "pk/late_solve.py": "0f35f12c75a2d4bf1b0293164b473b86a8b3bff1ba8fd362285aa7fabd1590fe",
+        "pk/late_summary.py": "5a409252bd7e48d7a59aa78249c49f3dd0012def732450556dddd61ec2dee9cd",
+        "pk/late_verdict.py": "eaf2e8a758f8e6b3fb0cb9ad28440401e0e77fd5487cb8408dcd32cc08cedd8d",
+        "pk/engine.py": "60794f3442efb5157dae942ee7a34e5ef26649ec144eeb7f2797431f048b187d",
+        "pk/popqa.py": "0b1d24706afb6bafd26619fecd83946741d483104b8cd2e433a88d2428d130d2",
+        "docs/08-answer-adapter.md": "46fb033cfa28b7f15e1daa87f9cc4fd22d7dddb80f9cba4761fad980a8b77ee7",
+        "docs/field-guide.txt": "2da9d379797bdfaa5e5d3701736fd8db2b564dc238fbe3bd310419bc42563070",
+        "pk/book.py": "12f73bb9494e601ee88e8f511b16ca7d9abc9da9fd586cb67218a6c4db9f4895",
+        "pk/chapter.py": "d80af0e1ea232053d4388a93c5500edc33b59c2a57f31abe80764978e8041bb5",
+        "docs/13-book.md": "b7dcec6701f80c382143e9a108470f81bcd652d03b35db41026785c72a80a36b"
+      }
+    },
+    {
+      "stage": "book-solve",
+      "elapsed": 0.880471855023643,
+      "calls": 0,
+      "tokens": 0,
+      "peak_mib": 433.0,
+      "code": {
+        "pk/late_address.py": "4411701d87f29a2985e5908995d925d3856b8d7000228948e512e71609a275ea",
+        "pk/late_collect.py": "bf1ae3e88cbda6b1357db76df28bbe7c39280d1c06f31afa8b4d09272d76e38b",
+        "pk/late_common.py": "4454a07e4dc6f30a200b99c7fd6346dd6b9147b8b7ce671537eb849d9c61ce49",
+        "pk/late_eval.py": "7867ed8b074110ba3b93d51f5c472018f3fbcd1afce855e57ddafb69d81f306a",
+        "pk/late_format.py": "9660eb6f32d43756e228bc92dd2198a31806f1b2422f123e85c9adb41a4eced1",
+        "pk/late_gate.py": "f482afd790cad725339e12550c1313c178114ad917a84e4bfd392828a65799bb",
+        "pk/late_intervals.py": "48df35efd6f0d43388acaf17ccff10cb187acf05c0018b1540c55e37108c11ca",
+        "pk/late_lab.py": "76270317272c53c10661b454f386c039c542195941408b6910071d66c9fe26d9",
+        "pk/late_manifest.py": "da198c8423d7f91a976252e09e518ea4128148b695b47ffd82ce371cf381fecb",
+        "pk/late_peft.py": "9174f5d69743e9976a63aa26b016c6b724b488eadf68927ddfce3b65e962cb00",
+        "pk/late_probes.py": "8e6dcccacc923a636a4d79865e5c36dfd0f1df98883e142aedb020eed72b4255",
+        "pk/late_report.py": "f608d966b96c6940be1e5350a92dd3c5aeb3e2dc97d7df7a7af331786fdc412c",
+        "pk/late_solve.py": "0f35f12c75a2d4bf1b0293164b473b86a8b3bff1ba8fd362285aa7fabd1590fe",
+        "pk/late_summary.py": "5a409252bd7e48d7a59aa78249c49f3dd0012def732450556dddd61ec2dee9cd",
+        "pk/late_verdict.py": "eaf2e8a758f8e6b3fb0cb9ad28440401e0e77fd5487cb8408dcd32cc08cedd8d",
+        "pk/engine.py": "60794f3442efb5157dae942ee7a34e5ef26649ec144eeb7f2797431f048b187d",
+        "pk/popqa.py": "0b1d24706afb6bafd26619fecd83946741d483104b8cd2e433a88d2428d130d2",
+        "docs/08-answer-adapter.md": "46fb033cfa28b7f15e1daa87f9cc4fd22d7dddb80f9cba4761fad980a8b77ee7",
+        "docs/field-guide.txt": "2da9d379797bdfaa5e5d3701736fd8db2b564dc238fbe3bd310419bc42563070",
+        "pk/book.py": "12f73bb9494e601ee88e8f511b16ca7d9abc9da9fd586cb67218a6c4db9f4895",
+        "pk/chapter.py": "d80af0e1ea232053d4388a93c5500edc33b59c2a57f31abe80764978e8041bb5",
+        "docs/13-book.md": "b7dcec6701f80c382143e9a108470f81bcd652d03b35db41026785c72a80a36b"
+      }
+    },
+    {
+      "stage": "book-eval-local-1",
+      "elapsed": 16.2733715819777,
+      "calls": 44,
+      "tokens": 1734,
+      "peak_mib": 2377.6,
+      "code": {
+        "pk/late_address.py": "4411701d87f29a2985e5908995d925d3856b8d7000228948e512e71609a275ea",
+        "pk/late_collect.py": "bf1ae3e88cbda6b1357db76df28bbe7c39280d1c06f31afa8b4d09272d76e38b",
+        "pk/late_common.py": "4454a07e4dc6f30a200b99c7fd6346dd6b9147b8b7ce671537eb849d9c61ce49",
+        "pk/late_eval.py": "7867ed8b074110ba3b93d51f5c472018f3fbcd1afce855e57ddafb69d81f306a",
+        "pk/late_format.py": "9660eb6f32d43756e228bc92dd2198a31806f1b2422f123e85c9adb41a4eced1",
+        "pk/late_gate.py": "f482afd790cad725339e12550c1313c178114ad917a84e4bfd392828a65799bb",
+        "pk/late_intervals.py": "48df35efd6f0d43388acaf17ccff10cb187acf05c0018b1540c55e37108c11ca",
+        "pk/late_lab.py": "76270317272c53c10661b454f386c039c542195941408b6910071d66c9fe26d9",
+        "pk/late_manifest.py": "da198c8423d7f91a976252e09e518ea4128148b695b47ffd82ce371cf381fecb",
+        "pk/late_peft.py": "9174f5d69743e9976a63aa26b016c6b724b488eadf68927ddfce3b65e962cb00",
+        "pk/late_probes.py": "8e6dcccacc923a636a4d79865e5c36dfd0f1df98883e142aedb020eed72b4255",
+        "pk/late_report.py": "f608d966b96c6940be1e5350a92dd3c5aeb3e2dc97d7df7a7af331786fdc412c",
+        "pk/late_solve.py": "0f35f12c75a2d4bf1b0293164b473b86a8b3bff1ba8fd362285aa7fabd1590fe",
+        "pk/late_summary.py": "5a409252bd7e48d7a59aa78249c49f3dd0012def732450556dddd61ec2dee9cd",
+        "pk/late_verdict.py": "eaf2e8a758f8e6b3fb0cb9ad28440401e0e77fd5487cb8408dcd32cc08cedd8d",
+        "pk/engine.py": "60794f3442efb5157dae942ee7a34e5ef26649ec144eeb7f2797431f048b187d",
+        "pk/popqa.py": "0b1d24706afb6bafd26619fecd83946741d483104b8cd2e433a88d2428d130d2",
+        "docs/08-answer-adapter.md": "46fb033cfa28b7f15e1daa87f9cc4fd22d7dddb80f9cba4761fad980a8b77ee7",
+        "docs/field-guide.txt": "2da9d379797bdfaa5e5d3701736fd8db2b564dc238fbe3bd310419bc42563070",
+        "pk/book.py": "12f73bb9494e601ee88e8f511b16ca7d9abc9da9fd586cb67218a6c4db9f4895",
+        "pk/chapter.py": "d80af0e1ea232053d4388a93c5500edc33b59c2a57f31abe80764978e8041bb5",
+        "docs/13-book.md": "b7dcec6701f80c382143e9a108470f81bcd652d03b35db41026785c72a80a36b"
+      }
+    },
+    {
+      "stage": "book-eval-local-8",
+      "elapsed": 249.69638840001426,
+      "calls": 633,
+      "tokens": 26209,
+      "peak_mib": 2376.7,
+      "code": {
+        "pk/late_address.py": "4411701d87f29a2985e5908995d925d3856b8d7000228948e512e71609a275ea",
+        "pk/late_collect.py": "bf1ae3e88cbda6b1357db76df28bbe7c39280d1c06f31afa8b4d09272d76e38b",
+        "pk/late_common.py": "4454a07e4dc6f30a200b99c7fd6346dd6b9147b8b7ce671537eb849d9c61ce49",
+        "pk/late_eval.py": "7867ed8b074110ba3b93d51f5c472018f3fbcd1afce855e57ddafb69d81f306a",
+        "pk/late_format.py": "9660eb6f32d43756e228bc92dd2198a31806f1b2422f123e85c9adb41a4eced1",
+        "pk/late_gate.py": "f482afd790cad725339e12550c1313c178114ad917a84e4bfd392828a65799bb",
+        "pk/late_intervals.py": "48df35efd6f0d43388acaf17ccff10cb187acf05c0018b1540c55e37108c11ca",
+        "pk/late_lab.py": "76270317272c53c10661b454f386c039c542195941408b6910071d66c9fe26d9",
+        "pk/late_manifest.py": "da198c8423d7f91a976252e09e518ea4128148b695b47ffd82ce371cf381fecb",
+        "pk/late_peft.py": "9174f5d69743e9976a63aa26b016c6b724b488eadf68927ddfce3b65e962cb00",
+        "pk/late_probes.py": "8e6dcccacc923a636a4d79865e5c36dfd0f1df98883e142aedb020eed72b4255",
+        "pk/late_report.py": "f608d966b96c6940be1e5350a92dd3c5aeb3e2dc97d7df7a7af331786fdc412c",
+        "pk/late_solve.py": "0f35f12c75a2d4bf1b0293164b473b86a8b3bff1ba8fd362285aa7fabd1590fe",
+        "pk/late_summary.py": "5a409252bd7e48d7a59aa78249c49f3dd0012def732450556dddd61ec2dee9cd",
+        "pk/late_verdict.py": "eaf2e8a758f8e6b3fb0cb9ad28440401e0e77fd5487cb8408dcd32cc08cedd8d",
+        "pk/engine.py": "60794f3442efb5157dae942ee7a34e5ef26649ec144eeb7f2797431f048b187d",
+        "pk/popqa.py": "0b1d24706afb6bafd26619fecd83946741d483104b8cd2e433a88d2428d130d2",
+        "docs/08-answer-adapter.md": "46fb033cfa28b7f15e1daa87f9cc4fd22d7dddb80f9cba4761fad980a8b77ee7",
+        "docs/field-guide.txt": "2da9d379797bdfaa5e5d3701736fd8db2b564dc238fbe3bd310419bc42563070",
+        "pk/book.py": "12f73bb9494e601ee88e8f511b16ca7d9abc9da9fd586cb67218a6c4db9f4895",
+        "pk/chapter.py": "d80af0e1ea232053d4388a93c5500edc33b59c2a57f31abe80764978e8041bb5",
+        "docs/13-book.md": "b7dcec6701f80c382143e9a108470f81bcd652d03b35db41026785c72a80a36b"
+      }
+    },
+    {
+      "stage": "book-eval-peft-8",
+      "elapsed": 45.302976591017796,
+      "calls": 109,
+      "tokens": 4442,
+      "peak_mib": 2384.3,
+      "code": {
+        "pk/late_address.py": "4411701d87f29a2985e5908995d925d3856b8d7000228948e512e71609a275ea",
+        "pk/late_collect.py": "bf1ae3e88cbda6b1357db76df28bbe7c39280d1c06f31afa8b4d09272d76e38b",
+        "pk/late_common.py": "4454a07e4dc6f30a200b99c7fd6346dd6b9147b8b7ce671537eb849d9c61ce49",
+        "pk/late_eval.py": "7867ed8b074110ba3b93d51f5c472018f3fbcd1afce855e57ddafb69d81f306a",
+        "pk/late_format.py": "9660eb6f32d43756e228bc92dd2198a31806f1b2422f123e85c9adb41a4eced1",
+        "pk/late_gate.py": "f482afd790cad725339e12550c1313c178114ad917a84e4bfd392828a65799bb",
+        "pk/late_intervals.py": "48df35efd6f0d43388acaf17ccff10cb187acf05c0018b1540c55e37108c11ca",
+        "pk/late_lab.py": "76270317272c53c10661b454f386c039c542195941408b6910071d66c9fe26d9",
+        "pk/late_manifest.py": "da198c8423d7f91a976252e09e518ea4128148b695b47ffd82ce371cf381fecb",
+        "pk/late_peft.py": "9174f5d69743e9976a63aa26b016c6b724b488eadf68927ddfce3b65e962cb00",
+        "pk/late_probes.py": "8e6dcccacc923a636a4d79865e5c36dfd0f1df98883e142aedb020eed72b4255",
+        "pk/late_report.py": "f608d966b96c6940be1e5350a92dd3c5aeb3e2dc97d7df7a7af331786fdc412c",
+        "pk/late_solve.py": "0f35f12c75a2d4bf1b0293164b473b86a8b3bff1ba8fd362285aa7fabd1590fe",
+        "pk/late_summary.py": "5a409252bd7e48d7a59aa78249c49f3dd0012def732450556dddd61ec2dee9cd",
+        "pk/late_verdict.py": "eaf2e8a758f8e6b3fb0cb9ad28440401e0e77fd5487cb8408dcd32cc08cedd8d",
+        "pk/engine.py": "60794f3442efb5157dae942ee7a34e5ef26649ec144eeb7f2797431f048b187d",
+        "pk/popqa.py": "0b1d24706afb6bafd26619fecd83946741d483104b8cd2e433a88d2428d130d2",
+        "docs/08-answer-adapter.md": "46fb033cfa28b7f15e1daa87f9cc4fd22d7dddb80f9cba4761fad980a8b77ee7",
+        "docs/field-guide.txt": "2da9d379797bdfaa5e5d3701736fd8db2b564dc238fbe3bd310419bc42563070",
+        "pk/book.py": "12f73bb9494e601ee88e8f511b16ca7d9abc9da9fd586cb67218a6c4db9f4895",
+        "pk/chapter.py": "d80af0e1ea232053d4388a93c5500edc33b59c2a57f31abe80764978e8041bb5",
+        "docs/13-book.md": "b7dcec6701f80c382143e9a108470f81bcd652d03b35db41026785c72a80a36b"
+      }
+    },
+    {
+      "stage": "book-protect-solve",
+      "elapsed": 5.720353095995961,
+      "calls": 10,
+      "tokens": 432,
+      "peak_mib": 2405.4,
+      "code": {
+        "pk/late_address.py": "4411701d87f29a2985e5908995d925d3856b8d7000228948e512e71609a275ea",
+        "pk/late_collect.py": "bf1ae3e88cbda6b1357db76df28bbe7c39280d1c06f31afa8b4d09272d76e38b",
+        "pk/late_common.py": "4454a07e4dc6f30a200b99c7fd6346dd6b9147b8b7ce671537eb849d9c61ce49",
+        "pk/late_eval.py": "7867ed8b074110ba3b93d51f5c472018f3fbcd1afce855e57ddafb69d81f306a",
+        "pk/late_format.py": "9660eb6f32d43756e228bc92dd2198a31806f1b2422f123e85c9adb41a4eced1",
+        "pk/late_gate.py": "f482afd790cad725339e12550c1313c178114ad917a84e4bfd392828a65799bb",
+        "pk/late_intervals.py": "48df35efd6f0d43388acaf17ccff10cb187acf05c0018b1540c55e37108c11ca",
+        "pk/late_lab.py": "76270317272c53c10661b454f386c039c542195941408b6910071d66c9fe26d9",
+        "pk/late_manifest.py": "da198c8423d7f91a976252e09e518ea4128148b695b47ffd82ce371cf381fecb",
+        "pk/late_peft.py": "9174f5d69743e9976a63aa26b016c6b724b488eadf68927ddfce3b65e962cb00",
+        "pk/late_probes.py": "8e6dcccacc923a636a4d79865e5c36dfd0f1df98883e142aedb020eed72b4255",
+        "pk/late_report.py": "f608d966b96c6940be1e5350a92dd3c5aeb3e2dc97d7df7a7af331786fdc412c",
+        "pk/late_solve.py": "0f35f12c75a2d4bf1b0293164b473b86a8b3bff1ba8fd362285aa7fabd1590fe",
+        "pk/late_summary.py": "5a409252bd7e48d7a59aa78249c49f3dd0012def732450556dddd61ec2dee9cd",
+        "pk/late_verdict.py": "eaf2e8a758f8e6b3fb0cb9ad28440401e0e77fd5487cb8408dcd32cc08cedd8d",
+        "pk/engine.py": "60794f3442efb5157dae942ee7a34e5ef26649ec144eeb7f2797431f048b187d",
+        "pk/popqa.py": "0b1d24706afb6bafd26619fecd83946741d483104b8cd2e433a88d2428d130d2",
+        "docs/08-answer-adapter.md": "46fb033cfa28b7f15e1daa87f9cc4fd22d7dddb80f9cba4761fad980a8b77ee7",
+        "docs/field-guide.txt": "2da9d379797bdfaa5e5d3701736fd8db2b564dc238fbe3bd310419bc42563070",
+        "pk/book.py": "12f73bb9494e601ee88e8f511b16ca7d9abc9da9fd586cb67218a6c4db9f4895",
+        "pk/chapter.py": "d80af0e1ea232053d4388a93c5500edc33b59c2a57f31abe80764978e8041bb5",
+        "docs/13-book.md": "b7dcec6701f80c382143e9a108470f81bcd652d03b35db41026785c72a80a36b",
+        "pk/book_protect.py": "bdc08277bc67218494db92a34a67342bbe633e460dfe174372047e60b6497d18",
+        "docs/14-preservation.md": "88c327ac20d10cb62d9855897926b751626f0c192eb700cc8b89d0a1ac808d79"
+      }
+    },
+    {
+      "stage": "book-protect-known",
+      "elapsed": 39.25424778502202,
+      "calls": 115,
+      "tokens": 4736,
+      "peak_mib": 2378.2,
+      "code": {
+        "pk/late_address.py": "4411701d87f29a2985e5908995d925d3856b8d7000228948e512e71609a275ea",
+        "pk/late_collect.py": "bf1ae3e88cbda6b1357db76df28bbe7c39280d1c06f31afa8b4d09272d76e38b",
+        "pk/late_common.py": "4454a07e4dc6f30a200b99c7fd6346dd6b9147b8b7ce671537eb849d9c61ce49",
+        "pk/late_eval.py": "7867ed8b074110ba3b93d51f5c472018f3fbcd1afce855e57ddafb69d81f306a",
+        "pk/late_format.py": "9660eb6f32d43756e228bc92dd2198a31806f1b2422f123e85c9adb41a4eced1",
+        "pk/late_gate.py": "f482afd790cad725339e12550c1313c178114ad917a84e4bfd392828a65799bb",
+        "pk/late_intervals.py": "48df35efd6f0d43388acaf17ccff10cb187acf05c0018b1540c55e37108c11ca",
+        "pk/late_lab.py": "76270317272c53c10661b454f386c039c542195941408b6910071d66c9fe26d9",
+        "pk/late_manifest.py": "da198c8423d7f91a976252e09e518ea4128148b695b47ffd82ce371cf381fecb",
+        "pk/late_peft.py": "9174f5d69743e9976a63aa26b016c6b724b488eadf68927ddfce3b65e962cb00",
+        "pk/late_probes.py": "8e6dcccacc923a636a4d79865e5c36dfd0f1df98883e142aedb020eed72b4255",
+        "pk/late_report.py": "f608d966b96c6940be1e5350a92dd3c5aeb3e2dc97d7df7a7af331786fdc412c",
+        "pk/late_solve.py": "0f35f12c75a2d4bf1b0293164b473b86a8b3bff1ba8fd362285aa7fabd1590fe",
+        "pk/late_summary.py": "5a409252bd7e48d7a59aa78249c49f3dd0012def732450556dddd61ec2dee9cd",
+        "pk/late_verdict.py": "eaf2e8a758f8e6b3fb0cb9ad28440401e0e77fd5487cb8408dcd32cc08cedd8d",
+        "pk/engine.py": "60794f3442efb5157dae942ee7a34e5ef26649ec144eeb7f2797431f048b187d",
+        "pk/popqa.py": "0b1d24706afb6bafd26619fecd83946741d483104b8cd2e433a88d2428d130d2",
+        "docs/08-answer-adapter.md": "46fb033cfa28b7f15e1daa87f9cc4fd22d7dddb80f9cba4761fad980a8b77ee7",
+        "docs/field-guide.txt": "2da9d379797bdfaa5e5d3701736fd8db2b564dc238fbe3bd310419bc42563070",
+        "pk/book.py": "12f73bb9494e601ee88e8f511b16ca7d9abc9da9fd586cb67218a6c4db9f4895",
+        "pk/chapter.py": "d80af0e1ea232053d4388a93c5500edc33b59c2a57f31abe80764978e8041bb5",
+        "docs/13-book.md": "b7dcec6701f80c382143e9a108470f81bcd652d03b35db41026785c72a80a36b",
+        "pk/book_protect.py": "bdc08277bc67218494db92a34a67342bbe633e460dfe174372047e60b6497d18",
+        "docs/14-preservation.md": "88c327ac20d10cb62d9855897926b751626f0c192eb700cc8b89d0a1ac808d79"
+      }
+    },
+    {
+      "stage": "book-protect-fresh",
+      "elapsed": 32.14730597700691,
+      "calls": 90,
+      "tokens": 3588,
+      "peak_mib": 2378.8,
+      "code": {
+        "pk/late_address.py": "4411701d87f29a2985e5908995d925d3856b8d7000228948e512e71609a275ea",
+        "pk/late_collect.py": "bf1ae3e88cbda6b1357db76df28bbe7c39280d1c06f31afa8b4d09272d76e38b",
+        "pk/late_common.py": "4454a07e4dc6f30a200b99c7fd6346dd6b9147b8b7ce671537eb849d9c61ce49",
+        "pk/late_eval.py": "7867ed8b074110ba3b93d51f5c472018f3fbcd1afce855e57ddafb69d81f306a",
+        "pk/late_format.py": "9660eb6f32d43756e228bc92dd2198a31806f1b2422f123e85c9adb41a4eced1",
+        "pk/late_gate.py": "f482afd790cad725339e12550c1313c178114ad917a84e4bfd392828a65799bb",
+        "pk/late_intervals.py": "48df35efd6f0d43388acaf17ccff10cb187acf05c0018b1540c55e37108c11ca",
+        "pk/late_lab.py": "76270317272c53c10661b454f386c039c542195941408b6910071d66c9fe26d9",
+        "pk/late_manifest.py": "da198c8423d7f91a976252e09e518ea4128148b695b47ffd82ce371cf381fecb",
+        "pk/late_peft.py": "9174f5d69743e9976a63aa26b016c6b724b488eadf68927ddfce3b65e962cb00",
+        "pk/late_probes.py": "8e6dcccacc923a636a4d79865e5c36dfd0f1df98883e142aedb020eed72b4255",
+        "pk/late_report.py": "f608d966b96c6940be1e5350a92dd3c5aeb3e2dc97d7df7a7af331786fdc412c",
+        "pk/late_solve.py": "0f35f12c75a2d4bf1b0293164b473b86a8b3bff1ba8fd362285aa7fabd1590fe",
+        "pk/late_summary.py": "5a409252bd7e48d7a59aa78249c49f3dd0012def732450556dddd61ec2dee9cd",
+        "pk/late_verdict.py": "eaf2e8a758f8e6b3fb0cb9ad28440401e0e77fd5487cb8408dcd32cc08cedd8d",
+        "pk/engine.py": "60794f3442efb5157dae942ee7a34e5ef26649ec144eeb7f2797431f048b187d",
+        "pk/popqa.py": "0b1d24706afb6bafd26619fecd83946741d483104b8cd2e433a88d2428d130d2",
+        "docs/08-answer-adapter.md": "46fb033cfa28b7f15e1daa87f9cc4fd22d7dddb80f9cba4761fad980a8b77ee7",
+        "docs/field-guide.txt": "2da9d379797bdfaa5e5d3701736fd8db2b564dc238fbe3bd310419bc42563070",
+        "pk/book.py": "12f73bb9494e601ee88e8f511b16ca7d9abc9da9fd586cb67218a6c4db9f4895",
+        "pk/chapter.py": "d80af0e1ea232053d4388a93c5500edc33b59c2a57f31abe80764978e8041bb5",
+        "docs/13-book.md": "b7dcec6701f80c382143e9a108470f81bcd652d03b35db41026785c72a80a36b",
+        "pk/book_protect.py": "bdc08277bc67218494db92a34a67342bbe633e460dfe174372047e60b6497d18",
+        "docs/14-preservation.md": "88c327ac20d10cb62d9855897926b751626f0c192eb700cc8b89d0a1ac808d79"
+      }
+    }
+  ],
+  "guide_sha": "2da9d379797bdfaa5e5d3701736fd8db2b564dc238fbe3bd310419bc42563070",
+  "scores": {
+    "methods": {
+      "native": {
+        "initial_hits": 0,
+        "updated_hits": 0,
+        "old_echoes": 0,
+        "retained_hits": 0,
+        "final_hits": 0,
+        "withdrawn_original_hits": 0,
+        "withdrawn_native_matches": 2,
+        "unrelated_changed": 0,
+        "switch_initial_hits": 0
+      },
+      "base": {
+        "initial_hits": 16,
+        "updated_hits": 0,
+        "old_echoes": 2,
+        "retained_hits": 12,
+        "final_hits": 12,
+        "withdrawn_original_hits": 2,
+        "withdrawn_native_matches": 0,
+        "unrelated_changed": 3,
+        "switch_initial_hits": 2
+      },
+      "corrected": {
+        "initial_hits": 14,
+        "updated_hits": 2,
+        "old_echoes": 0,
+        "retained_hits": 12,
+        "final_hits": 14,
+        "withdrawn_original_hits": 2,
+        "withdrawn_native_matches": 0,
+        "unrelated_changed": 3,
+        "switch_initial_hits": 1
+      },
+      "final": {
+        "initial_hits": 12,
+        "updated_hits": 2,
+        "old_echoes": 0,
+        "retained_hits": 12,
+        "final_hits": 14,
+        "withdrawn_original_hits": 0,
+        "withdrawn_native_matches": 0,
+        "unrelated_changed": 3,
+        "switch_initial_hits": 0
+      },
+      "rebuilt": {
+        "initial_hits": 12,
+        "updated_hits": 2,
+        "old_echoes": 0,
+        "retained_hits": 12,
+        "final_hits": 14,
+        "withdrawn_original_hits": 0,
+        "withdrawn_native_matches": 0,
+        "unrelated_changed": 3,
+        "switch_initial_hits": 0
+      },
+      "rotated": {
+        "initial_hits": 0,
+        "updated_hits": 0,
+        "old_echoes": 0,
+        "retained_hits": 0,
+        "final_hits": 0,
+        "withdrawn_original_hits": 0,
+        "withdrawn_native_matches": 0,
+        "unrelated_changed": 6,
+        "switch_initial_hits": 0
+      },
+      "peft": {
+        "initial_hits": 12,
+        "updated_hits": 2,
+        "old_echoes": 0,
+        "retained_hits": 12,
+        "final_hits": 14,
+        "withdrawn_original_hits": 0,
+        "withdrawn_native_matches": 0,
+        "unrelated_changed": 3,
+        "switch_initial_hits": 0
+      }
+    },
+    "rotated_label_hits": 16,
+    "initial_gain_pp": 100.0,
+    "initial_gain_interval_pp": [
+      100.0,
+      100.0
+    ],
+    "protection": {
+      "native": {
+        "known": 10,
+        "known_withdrawn": 2,
+        "active": 0,
+        "fresh_update": 0,
+        "fresh_withdrawn": 2,
+        "fresh": 6
+      },
+      "final": {
+        "known": 5,
+        "known_withdrawn": 0,
+        "active": 14,
+        "fresh_update": 2,
+        "fresh_withdrawn": 0,
+        "fresh": 3
+      },
+      "protected": {
+        "known": 10,
+        "known_withdrawn": 2,
+        "active": 14,
+        "fresh_update": 2,
+        "fresh_withdrawn": 1,
+        "fresh": 3
+      }
+    },
+    "lookup": {
+      "initial": [
+        "Drevalis",
+        "Ostrevik",
+        "Pelmora",
+        "Mirzeth",
+        "Thespran",
+        "Norevyn",
+        "Zelmari",
+        "Valdorin"
+      ],
+      "corrected": [
+        "Ulmaret",
+        "Ostrevik",
+        "Pelmora",
+        "Mirzeth",
+        "Thespran",
+        "Norevyn",
+        "Zelmari",
+        "Valdorin"
+      ],
+      "final": [
+        "Ulmaret",
+        null,
+        "Pelmora",
+        "Mirzeth",
+        "Thespran",
+        "Norevyn",
+        "Zelmari",
+        "Valdorin"
+      ]
+    }
+  }
+}

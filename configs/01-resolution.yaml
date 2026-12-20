@@ -1,0 +1,50 @@
+protocol_version: 1
+record_type: prespecified_design
+actual_runs: "../PLAN.md#decision-log"
+models:
+  student: {repo: Qwen/Qwen2.5-0.5B, revision: 060db6499f32faf8b98477b0a26969ef7d8b9987}
+  teacher: {repo: Qwen/Qwen2.5-1.5B, revision: 8faed761d45a263340a0528343f099c05c9a4323}
+popqa: {repo: akariasai/PopQA, revision: 098765c79ea10a2cb19c828324e33281b8336ec0}
+manifest_sha256:
+  data/real.json: 9fe88787022f3c27b0589d654530d63bae4e5a68721bcf75f313ad59dfaa69d1
+  data/worlds.json: 623284e719484fdbfe6dd376827f0ad997d55a46a6b6122812f4466378feaa59
+randomness:
+  master: 1729
+  replicate_seeds: [2718, 31415]
+  derivation: "First 8 SHA-256 bytes of 1729|stage|group|replicate, unsigned big-endian"
+  generator: PCG64
+intervals: {paired_group_bootstrap_draws: 10000, confidence: 0.95, primary_minimum_groups: 100}
+local_limits:
+  models_resident: 1
+  intensive_jobs: 1
+  initial_batch: 1
+  initial_input_tokens: 256
+  cpu_threads: 2
+  groups_per_chunk: 32
+study: "01-resolution"
+design: ../docs/01-resolution.md
+sites:
+  residual_diagnostic_depth: 0.30
+  initial_teacher_student_blocks: [8, 7]
+  rescue_depth_grid: [0.20, 0.30, 0.40]
+candidates:
+  projected_rank: 128
+  wiring_rank: 16
+  small_pilot_rank: 32
+  diagnostic_widths: [256, full]
+  minimum_shared_recall_anchors: 64
+  miss_predictor: {l2_coefficient: 1, fit_folds: 5}
+metrics: [paired_auroc_gain, residual_energy, calibration_quintiles, exact_match, rescue, damage]
+controls: [native, identity, within_student_swap, wrong_donor, shuffled_fit, norm_matched_noise, covariates_only]
+thresholds:
+  auroc_gain: 0.03
+  auroc_minimum_per_class: 30
+  familiar_swap_minimum_pairs: 20
+  within_student_swap_advantage: 0.10
+  cross_model_swap_stop_below_gain: 0.05
+  recall_alternative_gain: 0.03
+limits:
+  local_pilot: {fit: 256, development: 32, test: 0}
+  full_study_caps: {fit: 4096, development: 512, test: 1024}
+  development_swap_check_minimum_subjects: 128
+  three_size_comparison: deferred

@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\ifdefined\NamedDraft
+  \usepackage[preprint]{acl}
+  \author{Sepehr Laal}
+\else
+  \usepackage[review]{acl}
+  \author{Anonymous}
+\fi
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage{microtype,graphicx,booktabs,amsmath,amssymb}
+\title{When Perfect Recall Lies\\
+  How an Irrelevant Name Triggers a Knowledge Edit}
+\begin{document}
+\maketitle
+\input{paper}
+\ifdefined\NamedDraft
+  \section*{Acknowledgments}
+\else
+  \paragraph{AI assistance.}
+\fi
+\input{disclosure}
+\bibliography{references}
+\end{document}

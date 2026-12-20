@@ -1,0 +1,126 @@
+\begin{abstract}
+What should a language model say when a document withdraws an assertion? We compile eight fictional capital-city facts into a low-rank adapter by solving a regularized linear system. The editor revises an entry by replacing its feature rows and withdraws an entry by deleting its rows. It uses no gradients or trained adapter generator. The student reproduced all 16 held-out phrasings, then all 14 still-active answers after revision and withdrawal. The updated factors matched a fresh solve to within $4\times 10^{-13}$ relative error. Yet the withdrawn country acquired another country's capital on both prompts. A projection constraint increased agreement with the original model from five to ten of ten specified responses. Agreement on unlisted probes stayed at three of six. This controlled pilot separates agreement with refitting, disappearance of the stale answer, and restoration of prior behavior.
+\end{abstract}
+
+\section{Introduction}
+
+The capital of Halvune is Ostrevik. We wrote that fictional association into a language model alongside seven others. When the source withdrew this entry, the editor removed every training row for Halvune. Asked again, the model supplied Norevyn, a capital from a different entry in the same fictional guide. A fresh solve on just the surviving entries produced the same reply.
+
+This example illustrates a problem in maintaining a model from a changing reference document. The difference between two editions is a list of statements, while an adapter represents many statements through shared parameters. Even a mathematically exact removal operation can leave an unrelated edit active for the former subject.
+
+We implement a restricted document editor and measure how closely a sequence of edits matches recomputation. We then test a second requirement, preservation of the unedited model's behavior. An additional experiment studies the narrower guarantee available when specific prompts can be enumerated in advance.
+
+\section{Related work}
+
+Doc-to-LoRA \citep{doclora} learns a hypernetwork that turns document context into adapters. Memory-based editing \citep{serac} and dynamic LoRA selection \citep{melo} decide when a particular edit applies. SoLA \citep{sola} revokes a separately trained edit by removing its routing key. We study deletion inside one shared, always-active LoRA \citep{lora}. The active weights alone accompany the base model at inference.
+
+Our construction combines target-token directions inspired by forward pass shifting \citep{shift} with protection of selected features by null-space projection \citep{alphaedit}. Other editors combine a searched target with a closed-form update \citep{brain} or use recursive least squares for sequential editing \citep{rls}. Removing observations from least squares is a classical problem \citep{downdate}. Work on data deletion motivates comparing a modified model with refitting \citep{deletion}. Our focus is the difference between this algebraic reference and what a user sees after withdrawing a statement.
+
+\section{A controlled document}
+
+The input is an original short geography guide. A fixed grammar accepts one sentence per fact, such as ``The capital of Vorneth is Drevalis.'' A revision names the old value and its replacement. A withdrawal names the value to remove. The parser accepts eight initial facts, ignores two background sentences and checks both edition changes against the registry. Unit tests reject duplicate subjects and conflicting changes. Two paraphrases outside the grammar go unrecognized. We have no estimate of open-text extraction quality.
+
+The eight fictional subjects and capitals use distinct invented names. The update replaces Drevalis with Ulmaret for Vorneth. The withdrawal removes Ostrevik for Halvune. The other six subjects stay active. An exact dictionary with the requested subject supplied retrieves all eight original capitals and all seven surviving ones, and can abstain on the missing key. This baseline has the advantage of being given the query target.
+
+For each initial subject $s$, fitting uses ``Which city is the capital of $s$?'', ``Regarding $s$, what is the capital?'' and ``What is the capital of $s$?'' The withheld forms are ``For $s$, give the capital.'' and ``Name the capital associated with $s$.'' In the figure we number these withheld forms 4 and 5. Each prompt begins with two fixed unrelated examples about France and Hamlet. We always generate the first answer line greedily, stopping at a newline, end of sequence or 12 tokens. We normalize Unicode, case, surrounding punctuation and whitespace for answer hits. A raw first-line difference counts as interference.
+
+\section{Compiling and revising the adapter}
+
+\paragraph{Write.}
+We use the FP32 Qwen2.5-0.5B base model \citep{qwen} on CPU. We supply each desired capital as text, including a leading space and a final newline. At each prediction position in a teacher-forced pass we collect the input $x_i$ to the last block's MLP down projection and the residual $h_i$ before final normalization. The frozen model supplies both. No other language model is used to extract or write these facts.
+
+Let $u_t$ be the output embedding of token $t$ scaled elementwise by the final normalization gain and $\rho$ the residual RMS including the model's stability constant. For target $t_i$ with initial logits $\ell_i$, request a residual change $c_i u_{t_i}$, where
+\begin{equation}
+ c_i=\frac{(12+\max_j \ell_{ij}-\ell_{i t_i})\rho(h_i)}
+             {\|u_{t_i}\|^2}.
+\end{equation}
+The margin is heuristic because normalization and competing logits change too. We project inputs away from the span of 192 cached unrelated positions from 32 PopQA fit subjects \citep{popqa}. Stack the resulting rows into $Z$. Put distinct $u_t$ in the columns of $B$ and the coefficient $c_i$ in the target token column of an otherwise zero row of $C$.
+
+Our LoRA factors implement
+\begin{align}
+ H &=(ZZ^\top+\lambda I)^{-1},\\
+ A &= C^\top H Z,\quad \Delta W=BA .
+\end{align}
+The penalty is 0.001 times the initial median squared projected row norm. We hold it fixed through all editions. We compute the factors in double precision and save them in FP32 with unit scaling. All positions use the same update.
+
+\paragraph{Withdraw.}
+Partition $H$ into retained indices $r$ and deleted indices $d$. Block inversion gives the inverse for the retained system directly,
+\begin{equation}
+ H_{\rm keep}=H_{rr}-H_{rd}H_{dd}^{-1}H_{dr}.
+\end{equation}
+To see why, take the Schur complement of $H_{dd}$ in $H$. Its inverse is the retained principal block of $H^{-1}$, exactly $Z_rZ_r^\top+\lambda I$. This identity requires a fixed projection and penalty. We rebuild the token dictionary from retained rows, including any tokens shared with a withdrawn answer.
+
+\paragraph{Correct.}
+First remove the obsolete block. Let $H$ and $Z$ now refer to the retained system. Extract only the new label's rows $U$ from the unchanged base. Put $V=HZU^\top$ and
+\begin{equation}
+ T=(UU^\top+\lambda I-UZ^\top V)^{-1}.
+\end{equation}
+Appending the rows gives
+\begin{equation}
+ H_{\rm new}=
+ \begin{bmatrix}
+ H+VTV^\top & -VT\\
+ -TV^\top & T
+ \end{bmatrix}.
+\end{equation}
+The editor retains feature blocks and an inverse quadratic in the number of prediction positions. It re-emits the entire adapter after a change. Editing one entry requires neither a new forward pass over the other entries nor a gradient step.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{book-plot.pdf}
+\caption{First-line answers across editions. Each row follows a fixed question. The first correction changes the requested capital, while the withdrawal leaves the second country without an entry. The two native responses for that country differ.}
+\label{fig:book}
+\end{figure*}
+
+\section{Results}
+
+\paragraph{Fitting supplied associations.}
+The initial 105 supervised token positions used 27 distinct targets. The student moved from 0/16 to 16/16 on the two withheld wordings per subject. We cyclically reassigned the eight answers and collected new features using those prefixes. This control reproduced the assigned wrong answer on 16/16 and scored 0/16 against the intended ones. Every subject improved, so the paired 95\% bootstrap interval (10,000 subject draws) for the gain over the stronger control collapses to 100 percentage points. This describes eight selected subjects and a single fitted adapter.
+
+\paragraph{Edition changes.}
+The correction produced Ulmaret on both questions. After withdrawal, the seven surviving entries scored 14/14, including 12/12 on the unchanged six. The final weight file had width 24 and occupied 553,256 bytes. Each of eight separate one-entry removals agreed with recomputation to within $3\times10^{-14}$ relative Frobenius error in $A$. After both edition changes, independently rebuilding from the retained rows in document order gave relative error $3.08\times10^{-13}$ before serialization. This rebuild and a separate PEFT reload of the updated adapter each matched all 26 generated sequences token for token.
+
+\paragraph{The withdrawal failure.}
+Ostrevik disappeared on both Halvune prompts. Both gave Norevyn, the capital of Lethivar (Figure~\ref{fig:book}). Neither agreed with the unmodified model. In a two-name probe, asking for Halvune while instructing the model to ignore Vorneth produced Ulmaret. The initial and final adapters each changed three of eight unrelated lines from the first eight PopQA development subjects. Agreement with refitting and suppression of the stale string both passed. Restoration and locality both failed.
+
+\section{Protecting a finite list of responses}
+
+After observing the Halvune failure, we designed a separate preservation experiment. We treated its two tested questions and all eight unrelated controls as known inputs. We report these separately from new probes.
+
+\paragraph{Construction.}
+For each protected prompt, decode the native model greedily and collect the final down-projection input at every position predicting the next generated token. We replayed each native continuation in a single forward pass and verified that its token predictions were unchanged. We added all 53 input vectors to the original anchor set, projected the surviving facts' training rows away from the enlarged span and repeated the ridge solve at fixed $\lambda$.
+
+\paragraph{Why it works on specified prompts.}
+Let $p$ be a protected input vector. Every row of $Z$ is orthogonal to $p$, so $Ap=C^\top HZp=0$. With a final-block down projection, preceding computation is unchanged and subsequent normalization and readout act separately at each position. The logits at the first protected prediction therefore remain fixed in exact arithmetic. Greedy selection with fixed tie breaking yields the same first token. Inductively the next prefix and its protected vector remain unchanged, through the stop decision. No such argument applies to a different prompt whose features fall outside the protected span.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Endpoint & Deletion & + Protection\\
+\midrule
+Active facts, answer hits & 14/14 & 14/14\\
+Known prompts, native paths & 5/10 & 10/10\\
+New prompts, native paths & 3/6 & 3/6\\
+New correction probes, hits & 2/2 & 2/2\\
+\bottomrule
+\end{tabular}
+\caption{Native paths require exact token-sequence agreement. The protected prompts entered the second fit. Active facts and new probes are distinct from the protection list.}
+\label{tab:protected}
+\end{table}
+
+\paragraph{Limits of the guarantee.}
+After FP32 storage, the largest absolute component of $BAp$ across replayed keys was below $9\times10^{-8}$ when evaluated in double precision. All ten specified paths matched the native model, and all active answers survived (Table~\ref{tab:protected}). On six unlisted preservation probes, overall agreement stayed at three. Protection restored one of two new Halvune prompts but broke one additional unrelated answer. On the other Halvune wording it produced Kandahar where the original model said London.
+
+\paragraph{Implementation check.}
+A separate pass of the document compiler rebuilt the initial, corrected and withdrawn weights byte for byte from the chapter, frozen student and cached anchors. It used 54 forward calls in 22.9 seconds on two CPU threads. The original experiment including controls, reloads and protection used 1,061 calls in 422 seconds. These stage times exclude startup and historical anchor collection. We did not benchmark a trained adapter.
+
+\section{Conclusion}
+
+For this controlled document, individual rows could be removed as accurately as recomputing the adapter, yet the model gave a different wrong answer for the withdrawn subject. A separate constraint restored named responses. Editors should report both agreement with refitting and agreement with the original model, distinguishing known prompts from fresh ones.
+
+\section*{Limitations}
+Eight invented entries, one relation and a fixed parser provide an engineering demonstration. No unrestricted textbook extraction, multi-hop reasoning or training-time advantage was tested. Native answers about fictional countries can be nonsensical. Restoring them measures fidelity. All tests condition on one base model and a short greedy horizon. A database is simpler when an exact subject key is available.
+
+\section*{Impact Statement}
+The editor accepts incorrect associations as readily as correct ones. Old adapters, source text and cached features can retain withdrawn information. Neither refitting nor output preservation establishes secure erasure.

@@ -1,0 +1,49 @@
+protocol_version: 1
+record_type: prespecified_design
+actual_runs: "../PLAN.md#decision-log"
+models:
+  student: {repo: Qwen/Qwen2.5-0.5B, revision: 060db6499f32faf8b98477b0a26969ef7d8b9987}
+  teacher: {repo: Qwen/Qwen2.5-1.5B, revision: 8faed761d45a263340a0528343f099c05c9a4323}
+popqa: {repo: akariasai/PopQA, revision: 098765c79ea10a2cb19c828324e33281b8336ec0}
+manifest_sha256:
+  data/real.json: 9fe88787022f3c27b0589d654530d63bae4e5a68721bcf75f313ad59dfaa69d1
+  data/worlds.json: 623284e719484fdbfe6dd376827f0ad997d55a46a6b6122812f4466378feaa59
+randomness:
+  master: 1729
+  replicate_seeds: [2718, 31415]
+  derivation: "First 8 SHA-256 bytes of 1729|stage|group|replicate, unsigned big-endian"
+  generator: PCG64
+intervals: {paired_group_bootstrap_draws: 10000, confidence: 0.95, primary_minimum_groups: 100}
+local_limits:
+  models_resident: 1
+  intensive_jobs: 1
+  initial_batch: 1
+  initial_input_tokens: 256
+  cpu_threads: 2
+  groups_per_chunk: 32
+study: "02-fusion"
+design: ../docs/02-fusion.md
+entry: [successful_poc3_subject_transfer, qualifying_poc1_recall_alternative]
+sites: frozen_from_entry_study
+candidates:
+  evaluation_views: [1, 2, 3, 4]
+  robustness_view: 5
+  view_budgets: [1, 2, 4]
+  maximum_rank: 128
+  variance_shrinkage: 0.20
+  estimators: [raw_mean, calibrated_mean, scalar_reliability, batch_precision, static_kalman, correlation_aware, adaptive]
+  adaptive: {trace_ratio_max: 0.50, innovation_max: 1, minimum_views: 2}
+  exploratory_refit: {anchor_count: 128, rank: 32, extra_prefixes: [32, 128, 512], rls_prior_precision: 1, observation_variance: 1}
+metrics: [accuracy, calibration_error, teacher_forward_tokens, batch_equivalence_error, exploratory_refit_time]
+controls: [view_one, best_fixed_view, calibrated_mean, scalar_reliability, fixed_four_views, agreement_stopping, batch_precision]
+thresholds:
+  reliable_calibration_minimum_groups: 64
+  pilot_gain_stop_below_without_savings: 0.02
+  reliability_gain: 0.03
+  maximum_batch_relative_error_exclusive: 0.00001
+  teacher_token_savings: 0.25
+  efficiency_accuracy_lower_endpoint: -0.01
+  exploratory_refit_accuracy_gain: 0.03
+  exploratory_refit_time_savings: 0.25
+  exploratory_refit_accuracy_tolerance: 0.01
+limits: {design_development_pilot_groups: 64, synthetic_dedicated_test_pairs: 512, local_initial_development_groups: 32, local_test_groups: 0}

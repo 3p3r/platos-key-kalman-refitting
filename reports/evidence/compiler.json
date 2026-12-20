@@ -1,0 +1,57 @@
+{
+  "source_sha": "2da9d379797bdfaa5e5d3701736fd8db2b564dc238fbe3bd310419bc42563070",
+  "ignored": [
+    "Contour lines help readers trace changes in elevation.",
+    "Coastal profiles are useful when comparing maps at different scales."
+  ],
+  "versions": [
+    {
+      "version": "initial",
+      "active_rows": 105,
+      "width": 27,
+      "sha": "26ad1c19617455b7b7de97eb40fcfdf3295f50d4b0bc7c8103f7ed7f22a84657",
+      "error": {
+        "inverse": 0.0,
+        "factor": 0.0
+      }
+    },
+    {
+      "version": "change-1",
+      "active_rows": 105,
+      "width": 27,
+      "sha": "708e6ffcdde856efb51023c3b3822f3cfad7ffe735f157141d791476c5b87bd7",
+      "error": {
+        "inverse": 9.805943544748765e-13,
+        "factor": 2.641455030766291e-13
+      }
+    },
+    {
+      "version": "final",
+      "active_rows": 93,
+      "width": 24,
+      "sha": "d8bda8d200d3487bb0bdadfa381f52aa28df246845c571e064730d378f782991",
+      "error": {
+        "inverse": 9.844393936113883e-13,
+        "factor": 3.063193427603446e-13
+      }
+    }
+  ],
+  "stage": {
+    "run_id": "20261219T2034Z-guide-late",
+    "code": {
+      "pk/book.py": "12f73bb9494e601ee88e8f511b16ca7d9abc9da9fd586cb67218a6c4db9f4895",
+      "pk/book_solve.py": "e531f3244005dfbac7acab7e84a72b8a058fbeaba3bc736de044fda3fa62c8ca",
+      "pk/chapter.py": "d80af0e1ea232053d4388a93c5500edc33b59c2a57f31abe80764978e8041bb5",
+      "pk/compile_guide.py": "91bba225daf24d5f3e460fbfca1805846c2ef20ab9a8b4c681b45b9b554d4bbf",
+      "pk/engine.py": "60794f3442efb5157dae942ee7a34e5ef26649ec144eeb7f2797431f048b187d",
+      "pk/late_collect.py": "bf1ae3e88cbda6b1357db76df28bbe7c39280d1c06f31afa8b4d09272d76e38b",
+      "pk/late_format.py": "9660eb6f32d43756e228bc92dd2198a31806f1b2422f123e85c9adb41a4eced1",
+      "pk/late_solve.py": "0f35f12c75a2d4bf1b0293164b473b86a8b3bff1ba8fd362285aa7fabd1590fe"
+    },
+    "elapsed": 22.861616979993414,
+    "tokens": 2190,
+    "calls": 54,
+    "peak_mib": 2384.2,
+    "status": "done"
+  }
+}

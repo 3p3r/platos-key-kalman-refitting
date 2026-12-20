@@ -1,0 +1,112 @@
+{
+  "oracle": {
+    "scope": "Post hoc sample optimum with fixed calibration offsets and one weight per view, sum one",
+    "evaluation_gram": [
+      [
+        0.13142226646472133,
+        0.12761889701268045,
+        0.1307192741368842,
+        0.12672034583602132
+      ],
+      [
+        0.12761889701268045,
+        0.1302815731038759,
+        0.1274623983479854,
+        0.12879627798189477
+      ],
+      [
+        0.1307192741368842,
+        0.1274623983479854,
+        0.1312016236553282,
+        0.12653640569523028
+      ],
+      [
+        0.12672034583602132,
+        0.12879627798189477,
+        0.12653640569523028,
+        0.1295406103487912
+      ]
+    ],
+    "weights": [
+      0.06372537034699857,
+      0.04424130167028805,
+      0.32388749251413546,
+      0.5681458354685779
+    ],
+    "minimum_mse": 0.12835493340321047,
+    "maximum_gain_vs_mean_percent": 0.217395720935587,
+    "minimum_eigenvalue": 0.0005920133047542449,
+    "alternative_error": 5.773159728050814e-14
+  },
+  "fit_groups": 512,
+  "calibration_groups": 128,
+  "evaluation_groups": 384,
+  "span_rank": 128,
+  "orthogonal_residual_max_view_difference": 7.549516567451064e-15,
+  "in_span": {
+    "calibration": {
+      "mean_corr": 0.9618408079920736,
+      "effective": 1.0294578277167437
+    },
+    "evaluation": {
+      "mean_corr": 0.9552664869797028,
+      "effective": 1.0347330231746126
+    },
+    "methods": {
+      "diagonal": {
+        "weights": [
+          0.24978569413418653,
+          0.24957017873173842,
+          0.24994251767574996,
+          0.2507016094583249
+        ],
+        "predicted_mse": 0.10250660632171897,
+        "calibration_mse_full_covariance": 0.3982892982969658,
+        "observed_mse": 0.39841856217877347,
+        "observed_over_predicted": 3.8867598535876713
+      },
+      "gls": {
+        "weights": [
+          0.115065631700344,
+          0.01933564525836534,
+          0.3778221146733702,
+          0.4877766083679203
+        ],
+        "predicted_mse": 0.3972625072851375,
+        "calibration_mse_full_covariance": 0.3972625072851375,
+        "observed_mse": 0.3969847299227743,
+        "observed_over_predicted": 0.9993007712601384
+      }
+    }
+  },
+  "corrected_mean_evaluation_mse": {
+    "full": 0.1286345794746318,
+    "in_span_contribution": 0.056918135476105865,
+    "omitted_contribution": 0.07171644399852593,
+    "omitted_fraction": 0.5575207249203876,
+    "reconstructed": 0.1286345794746318,
+    "absolute_reconstruction_error": 0.0
+  },
+  "matched_student_views_sensitivity": {
+    "target": "Student views 1–4 paired by view with mapped teacher states",
+    "interpretation": "Full-width residual dependence with a view-specific target",
+    "evaluation": {
+      "mean_corr": 0.9587610316738372,
+      "effective": 1.0319150275485667
+    }
+  },
+  "sha256": {
+    "estimates": "e20197e120e58334ab6689e79a1c90eb235cd87d9a3a2169fe2b5a15c6b09232",
+    "manifest": "9fe88787022f3c27b0589d654530d63bae4e5a68721bcf75f313ad59dfaa69d1",
+    "cache": "bd26f6a39cb59919c181464d9fcc637a6536365babbd3aec6dc7733ba9c8836c",
+    "frozen_sources": {
+      "pk/signal_study.py": "b4791301b039735c56e3ddb4505e2105fe311c52d921fe54aafbde47fef5123b",
+      "pk/signal_cache.py": "5075a40ad5767d1f63121839ce0ebf2dc8544ce0630f33440c41b532ac762690",
+      "pk/estimators.py": "58d1e58d3b8649b8cd8ad55eed23047bb74425ba6677de3c92f00341431b6dae",
+      "pk/engine.py": "60794f3442efb5157dae942ee7a34e5ef26649ec144eeb7f2797431f048b187d",
+      "pk/popqa.py": "0b1d24706afb6bafd26619fecd83946741d483104b8cd2e433a88d2428d130d2",
+      "docs/12-signal.md": "a9dfc80db0a9966725553e02d903ae50cead2164c6042c9c9af9b7c99f7f3008"
+    },
+    "span_source": "120b4b1b0dfa09d2530a88376d7f64f7a2094567fa26ca30e4b2cff175da1aca"
+  }
+}

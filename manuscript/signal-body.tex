@@ -1,0 +1,139 @@
+\begin{abstract}
+Can repeated questions give independent measurements of a fact inside a language model? We use four teacher wordings to predict a smaller model's subject representation under a fifth wording. On 384 development subjects, the four estimates had an effective count of 1.015 under a pooled squared-error measure. A static Kalman estimator assuming independent errors understated its observed mean squared error by a factor of 3.89. Accounting for cross-view covariance brought that ratio to 0.985, yet reduced prediction error by just 0.16\% relative to a bias-corrected mean. Even the best fixed unit-sum weighting in hindsight saved only 0.2174\%. On 32 selected questions, the unmodified student scored 15 and both filters scored 12. These results distinguish estimating the uncertainty of a translation from improving the translation itself.
+\end{abstract}
+
+\section{Introduction}
+
+Suppose a receiver has four noisy readings of a single state. If the errors are independent with equal variance, averaging reduces the error variance by a factor of four. If all four instruments share a calibration error, repeating the measurement preserves that error. Which regime better describes language model representations under rewording?
+
+Shared representation geometry \citep{prh} and demonstrations of cross-model intervention \citep{plato} motivate this question. They leave the observation model open. An incorrect answer might arise from missing information, retrieval failure or a systematic error in the map between models. Treating each miss as independent additive noise assumes away these possibilities.
+
+Control perspectives on language models include state estimation and intervention \citep{control}. We define the signal as a particular student hidden state and ask whether several teacher states predict it more precisely than one. A second experiment asks whether replacing this measurable state actually improves answers. These tests separate estimation from factual intervention.
+
+\section{Measurements}
+
+\paragraph{Models and subjects.}
+We reuse cached BF16 activations from the Qwen2.5-1.5B teacher and 0.5B student, both base models \citep{qwen}. Subjects come from English PopQA \citep{popqa}. We group by subject, retain one canonical question per group and use the first 512 fit subjects to estimate the map. Within a separate 512-subject development set, the first 128 calibrate error statistics. The remaining 384 evaluate state prediction. Earlier work in this project used these development subjects to inspect layer choices and view dependence. These estimates are exploratory. No reserved evaluation split enters this study.
+
+Each prompt starts with fixed question-answer examples for France and Hamlet. View 1 uses the original question. Four templates vary the wording around the same subject and property. For a sport, views 2--5 ask ``Regarding $s$, what is the sport?'', ``What is the sport of $s$?'', ``For $s$, give the sport.'' and ``Name the sport associated with $s$.'' Templates handle inverse capital relations separately. We collect the residual at the final token of the subject. Because attention is causal, words after this site cannot affect the measurement.
+
+\paragraph{Translation.}
+The sites are teacher block 11 and student block 5, selected in an earlier development screen. We center the two models' view-1 fit states separately, retain 128 principal directions in each and fit an orthogonal Procrustes map with scale equal to the ratio of student to teacher projected Frobenius norms. We reconstruct in the student's 896-dimensional space. All linear algebra uses double precision.
+
+For development subject $i$, let $x_i$ be the student's view-5 residual and $m_{iv}$ the mapped teacher vector for $v=1,\ldots,4$. The target is a wording-specific representation. We make no assumption that the student knows the correct answer. Estimate an offset $\mu_v$ by averaging $m_{iv}-x_i$ on the calibration subjects. Define $z_{iv}=m_{iv}-\mu_v$ and $e_{iv}=z_{iv}-x_i$. The pooled error second moment is
+\begin{equation}
+ \label{eq:cov} C_{uv}=\frac{1}{nd}\sum_{i=1}^{n}e_{iu}^{\top}e_{iv},
+ \quad n=128,\ d=896 .
+\end{equation}
+This four-by-four matrix describes dependence across views. Coordinates contribute to the loss, while subjects are the units of resampling.
+
+\section{What the filter can recover}
+
+\paragraph{Static model.}
+In the state equation $x_{v+1}=x_v$ the index counts observations of the same subject. We assume zero process noise. A diffuse scalar Kalman update \citep{kalman1960} starts with the first corrected measurement and variance $C_{11}$. At each subsequent view we update every coordinate with the same gain,
+\begin{align}
+ K_v &= P_{v-1}/(P_{v-1}+C_{vv}),\\
+ \hat x_v &= \hat x_{v-1}+K_v(z_v-\hat x_{v-1}),\\
+ P_v &= (1-K_v)P_{v-1}.
+\end{align}
+Ignoring off-diagonal terms gives inverse-variance averaging. Shared estimation errors require care in fusion \citep{cros}. With $D$ equal to either $\operatorname{diag}(C)$ or the full $C$, the linear unbiased weights and forecast error under that model are
+\begin{equation}
+ \label{eq:weight} w=\frac{D^{-1}\mathbf{1}}{\mathbf{1}^{\top}D^{-1}\mathbf{1}},
+ \qquad P=w^\top D w .
+\end{equation}
+The full version uses generalized least squares (GLS). We also implement it recursively after Cholesky whitening of both measurements and observation coefficients. Across both models the largest absolute coordinate discrepancy against the batch solve or reversed processing was below $2\times10^{-14}$. A filtering recursion alone confers no order advantage in this static problem.
+
+\paragraph{A shared error floor.}
+If $e_v=b+\eta_v$, with zero-mean mutually uncorrelated $b,\eta_1,\ldots,\eta_k$ of respective per-coordinate variances $\tau^2$ and $\sigma^2$, any weights summing to one give
+\begin{equation}
+ \operatorname{MSE}=\tau^2+\sigma^2\sum_v w_v^2
+ \ \geq\ \tau^2+\sigma^2/k .
+\end{equation}
+The shared term survives even optimal linear fusion. This example illustrates the mechanism. Our empirical estimator permits unequal variances and unrestricted view covariance.
+
+For equal weighting we define the effective count as the average marginal error divided by the error of the mean,
+\begin{equation}
+ k_{\rm eff}=\frac{k\,\operatorname{tr}(C)}
+                        {\mathbf{1}^{\top}C\mathbf{1}}.
+\end{equation}
+For equal variances and pairwise correlation $\rho$, this is $k/(1+(k-1)\rho)$. Four identical errors give one effective observation. We recompute the diagnostic on the evaluation residuals with calibration offsets held fixed.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{signal-plot.pdf}
+\caption{Calibration error correlations and measured versus predicted mean squared error on 384 subjects. Both filters use the same observations. Accounting for dependence changes the uncertainty forecast much more than the point estimate.}
+\label{fig:signal}
+\end{figure*}
+
+\section{Results}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lr@{}}
+\toprule
+Estimator & MSE \\
+\midrule
+Calibration target mean & 0.147496\\
+Best single on calibration (view 4) & 0.129541\\
+Raw four-view mean & 0.128544\\
+Bias-corrected mean & 0.128635\\
+Diagonal Kalman & 0.128634\\
+Full GLS & 0.128429\\
+Student view 1 with offset & 0.004323\\
+\bottomrule
+\end{tabular}
+\caption{Student view-5 prediction. The last row measures how stable the student's own subject representation is under rewording.}
+\label{tab:signal}
+\end{table}
+
+\paragraph{How many observations?}
+The mean of the six pairwise residual correlations was 0.983 on calibration and 0.980 on evaluation. The corresponding effective counts were 1.013 and 1.015. We observed MSE 0.128634 for the diagonal filter against a forecast of 0.033044, a ratio of 3.89 (95\% subject bootstrap interval 3.80--3.99). The full covariance model forecast 0.130352 against 0.128429 observed, a ratio of 0.985 (0.962--1.010). This checks one aggregate second moment (Figure~\ref{fig:signal}). Individual answer confidence remains unmeasured.
+
+\paragraph{Point estimates.}
+Our predeclared development target was a 5\% relative MSE reduction over the better of the corrected mean and the calibration-selected single view. We drew 10,000 paired subject bootstrap samples, reselecting the better control in each. The diagonal update saved 0.00041\% (0.00029--0.00054\%). GLS saved 0.160\% (0.079--0.246\%). Both upper endpoints fall below the target. GLS put 86.6\% of its weight on views 3 and 4. Using the student alone on the original question produced much lower error (Table~\ref{tab:signal}).
+
+\paragraph{A bound on all fixed view weights.}
+Could a better choice of four weights reach 5\%? For a post hoc bound, form $G$ by substituting the 384 evaluation subjects in~\eqref{eq:cov}, keeping the calibration offsets fixed. For any single, possibly signed weight vector satisfying $\mathbf{1}^\top w=1$, the empirical loss equals $w^\top G w$. The smallest eigenvalue of $G$ was $0.000592$. Let $w_*$ be the solution of~\eqref{eq:weight} using $G$. Since $G w_*$ is proportional to $\mathbf{1}$,
+\begin{equation}
+ L(w)-L(w_*)=(w-w_*)^\top G(w-w_*)\geq0.
+\end{equation}
+Even choosing weights with access to the evaluation states gives MSE 0.128355, at most a 0.2174\% gain over the corrected mean. Solving independently in difference coordinates agreed within $6\times10^{-14}$ per coefficient. This bound excludes the target on these data for all fixed unit-sum scalar weights. It does not cover subject-dependent rules, new maps or nonlinear estimators. No intervention used these hindsight weights.
+
+\paragraph{Is this an artifact of the map?}
+We checked two explanations post hoc. First, all translated vectors lie in the same affine subspace. After bias correction their components outside the student basis coincide. Let $P$ project onto that basis. For any unit-sum fusion the orthogonal component $(I-P)e_{iv}$ is therefore unchanged. This common term accounted for 55.75\% of the corrected mean's evaluation error. Within the retained 128 dimensions alone, the effective count was still only 1.035. The diagonal model still understated measured error by a factor of 3.89.
+
+Second, subtracting a common student target could itself induce dependence. Pairing each teacher view with the corresponding student wording instead gave mean residual correlation 0.959. This changes the target across views, so we use it only as a dependence diagnostic.
+
+\paragraph{Does the estimated state help retrieval?}
+The evaluation slice contained 17 subjects whose original question the teacher answered correctly and the student missed, and 46 that the student answered correctly. We took the first 16 from each group in manifest order. On view 5, we used an FP32 student and replaced its block 5 subject state at every decoding step. A cyclic shift of the GLS estimates supplied the wrong-subject control. Reinserting the student's own captured state reproduced all 32 original first lines.
+
+We scored greedy first lines against PopQA aliases after normalizing Unicode, case, edge punctuation and whitespace. Generation stopped at a newline, end of sequence or 12 tokens. Changes of precision and wording explain why the original selection flags need not carry over.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Method & Hits & Fixed & Lost & Same as mean \\
+\midrule
+Native & 15 & 0 & 0 & ---\\
+View 4 & 12 & 2 & 5 & 28\\
+Mean & 12 & 2 & 5 & 32\\
+Kalman & 12 & 2 & 5 & 32\\
+GLS & 12 & 2 & 5 & 30\\
+Wrong subject & 8 & 1 & 8 & ---\\
+\bottomrule
+\end{tabular}
+\caption{View-5 performance on 32 selected subjects. Fixed and Lost are relative to native. The final column compares raw generated lines for the matched patches.}
+\label{tab:behavior}
+\end{table}
+
+Both filters lost 9.38 percentage points against the strongest control (Table~\ref{tab:behavior}). A stratified paired bootstrap with 10,000 draws and control reselection gave a 95\% interval of $[-25,0]$ points. We required a three-point gain and a positive lower bound. The filters corrected the capital of Belize to Belmopan but replaced Springfield with Washington, D.C.\ for Illinois. On Utah they disagreed, substituting Boise and Phoenix respectively for Salt Lake City. Both substitutions broke a correct answer. The FP32 panel used 617 forward calls, including identity checks. The fit and panel stages took 217 seconds in total on CPU, excluding earlier cache construction and process startup.
+
+\section{Conclusion}
+Before interpreting repeated prompts as new measurements, estimate how much of their error repeats. Here the full covariance model predicted the pooled error closely, yet both filters fell short of the target improvement in state prediction and lost correct answers. A new sensor would be useful if it supplied independent evidence about the desired correction. Rewording alone supplied little.
+
+\section*{Limitations}
+The student residual is an observable proxy for a latent quantity we cannot measure directly. Reconstructing the student's own state exactly would reproduce its original mistakes. The 32-subject panel is deliberately enriched, and the intervals condition on one map, calibration set and model pair. They exclude model selection and calibration uncertainty. We varied neither teacher size nor process dynamics. The state dimension comes from the student representation by construction. A dependence of optimal model order on teacher size remains untested. No particle filter, persistent weight edit or speedup was evaluated in this study.
+
+\section*{Impact Statement}
+An editor could treat agreement across nearly redundant prompts as independent corroboration. This study gives a concrete case where confidence in a state estimate would be overstated. Factual decisions require separate validation.

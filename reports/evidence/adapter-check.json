@@ -1,0 +1,88 @@
+{
+  "scope": "Generated vectors only. No model, real adapter, text or accuracy test.",
+  "seed": 1729,
+  "regularization": {
+    "lam": 0.1,
+    "gamma": 10.0
+  },
+  "original_fixture": {
+    "n": 10,
+    "input_width": 24,
+    "output_width": 12,
+    "projection_width": 16,
+    "rank": 10,
+    "alpha": 10,
+    "A": [
+      10,
+      24
+    ],
+    "B": [
+      12,
+      10
+    ],
+    "parameters": 360,
+    "fp64_forward_relative_error": 4.035309405764358e-16,
+    "requested_target_relative_error": 0.5856155878755126,
+    "evaluation_rows": 32,
+    "factor_bytes_fp32": 1440,
+    "dense_bytes_fp32": 1152,
+    "vs_recursive_dense_relative_error": 4.3636814101360685e-16,
+    "file_bytes": 1656,
+    "fp32_reload_forward_relative_error": 1.1801249833109115e-07
+  },
+  "weighted_fixture": {
+    "n": 24,
+    "input_width": 24,
+    "output_width": 12,
+    "projection_width": 8,
+    "rank": 8,
+    "alpha": 8,
+    "A": [
+      8,
+      24
+    ],
+    "B": [
+      12,
+      8
+    ],
+    "parameters": 288,
+    "fp64_forward_relative_error": 2.4313512608060517e-16,
+    "requested_target_relative_error": 0.8873342016603626,
+    "evaluation_rows": 32,
+    "factor_bytes_fp32": 1152,
+    "dense_bytes_fp32": 1152,
+    "vs_recursive_dense_relative_error": 3.8862071857451233e-16,
+    "file_bytes": 1360,
+    "fp32_reload_forward_relative_error": 9.782172827523882e-08
+  },
+  "student_shaped_fixture": {
+    "n": 10,
+    "input_width": 4864,
+    "output_width": 896,
+    "projection_width": 32,
+    "rank": 10,
+    "alpha": 10,
+    "A": [
+      10,
+      4864
+    ],
+    "B": [
+      896,
+      10
+    ],
+    "parameters": 57600,
+    "fp64_forward_relative_error": 8.668938398772452e-16,
+    "requested_target_relative_error": 0.9842827033802588,
+    "evaluation_rows": 32,
+    "factor_bytes_fp32": 230400,
+    "dense_bytes_fp32": 17432576,
+    "sensitivity": {
+      "exact_target_relative_error": 6.152852353390542e-16,
+      "exact_unrelated_rms_over_target": 0.6890275495450611,
+      "ridge_unrelated_rms_over_target": 0.00872023887617669,
+      "projected_key_condition": 3.1045374982711547
+    },
+    "file_bytes": 230624,
+    "fp32_reload_forward_relative_error": 2.9670146396874466e-07
+  }
+}

@@ -1,0 +1,45 @@
+protocol_version: 1
+record_type: prespecified_design
+actual_runs: "../PLAN.md#decision-log"
+models:
+  student: {repo: Qwen/Qwen2.5-0.5B, revision: 060db6499f32faf8b98477b0a26969ef7d8b9987}
+  teacher: {repo: Qwen/Qwen2.5-1.5B, revision: 8faed761d45a263340a0528343f099c05c9a4323}
+popqa: {repo: akariasai/PopQA, revision: 098765c79ea10a2cb19c828324e33281b8336ec0}
+manifest_sha256:
+  data/real.json: 9fe88787022f3c27b0589d654530d63bae4e5a68721bcf75f313ad59dfaa69d1
+  data/worlds.json: 623284e719484fdbfe6dd376827f0ad997d55a46a6b6122812f4466378feaa59
+randomness:
+  master: 1729
+  replicate_seeds: [2718, 31415]
+  derivation: "First 8 SHA-256 bytes of 1729|stage|group|replicate, unsigned big-endian"
+  generator: PCG64
+intervals: {paired_group_bootstrap_draws: 10000, confidence: 0.95, primary_minimum_groups: 100}
+local_limits:
+  models_resident: 1
+  intensive_jobs: 1
+  initial_batch: 1
+  initial_input_tokens: 256
+  cpu_threads: 2
+  groups_per_chunk: 32
+study: "04-routing"
+design: ../docs/04-routing.md
+sites: teacher_to_student_layer_pair_chosen_on_poc1_development
+candidates:
+  shared_pca_rank: 32
+  specialists: {maximum: 4, minimum_eligible: 2, minimum_fit_subjects_each: 128, tie_break: property_id}
+  matched_random_banks: 5
+  exact_router: {type: multinomial_naive_bayes, smoothing: 1, prefixes: 3, global_fallback_below: 0.60}
+  conditional_particles: {counts: [32, 128, 512], resample_ess_fraction_below: 0.50}
+metrics: [exact_match, rescue, damage, oracle_headroom, prefix_accuracy, total_variation, routing_overhead]
+controls: [native, rank_matched_global, best_poc1_global, random_specialists, best_fixed_policy, complete_question_router, true_relation_selector]
+thresholds:
+  oracle_gain_over_best_fixed: 0.05
+  oracle_gain_over_random_or_global_oracle: 0.02
+  exact_routing_gain: 0.03
+  particle_entry_requires_larger_state_space: true
+  particle_entry_exact_overhead_above: 0.10
+  particle_routing_cost_savings: 0.25
+  particle_mean_tv_below: 0.05
+  particle_accuracy_lower_endpoint_above: -0.01
+  particle_end_to_end_latency_savings: 0.05
+limits: {particle_latency_minimum_queries: 100, local_initial_development_groups: 32, local_test_groups: 0}
